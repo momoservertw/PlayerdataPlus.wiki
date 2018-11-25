@@ -27,6 +27,8 @@ updater:
 auto-clean:
   enable: false
   notifyOnSuccess: true
+  
+# You can add any plugin you want.  
 clean:
   logs:
     enable: false
@@ -63,7 +65,6 @@ clean:
     remove-command:
     - '/mcremove %player%'
     bypass-permission: playerdataplus.bypass.mcmmo
-    
   Mycommand:
     enable: false
     olderThan: 90
