@@ -1,4 +1,5 @@
-`# Supported placeholders in commands:
+`
+# Supported placeholders in commands:
 #   %player% is replaced with the player name.
 #   %uuid% is replaced with the player's uuid.
 #
@@ -80,4 +81,5 @@ clean:
     olderThan: 90
     remove-command:
     - '/house delete %player%'
-    bypass-permission: playerdataplus.bypass.houses`
+    bypass-permission: playerdataplus.bypass.houses
+`
