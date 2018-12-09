@@ -10,7 +10,7 @@
 * **/playerdataplus check \<player>** - check the date the player last logged in
 * **/playerdataplus checklist** - shows list of expire players
 * **/playerdataplus clean \<player/all>** - starting the cleaning task
-* **/playerdataplus delete \<player> \<pluginName>** - removes user from a database
+* **/playerdataplus delete \<player> \[pluginName]** - removes user from a database 
  
 # Permisssions
 1. playerdataplus.admin
