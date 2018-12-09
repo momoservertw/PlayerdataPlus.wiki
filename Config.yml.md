@@ -1,18 +1,17 @@
-<pre><code># Supported placeholders in commands:
+<pre><code>
+# Supported placeholders in commands:
 #   %player% is replaced with the player name.
 #   %uuid% is replaced with the player's uuid.
 #
 # For example, if you want to delete expire playerdata in special plugin:
 # ExamplePlugin:
 #   enable: false
-#   older-than: 90
 #   source:
 #   - plugins\ExanplePlugin1\userdata\%uuid%.yml
 #
 # Using commands to delete the data from database. Very useful in MySQL database.
 # ExamplePlugin:
 #   enable: false
-#   older-than: 90
 #   remove-command:
 #   - /exampleplugin2 purge %player%
 
