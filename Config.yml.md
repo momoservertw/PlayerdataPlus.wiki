@@ -1,34 +1,45 @@
-<pre><code>
-# Supported placeholders in commands:
+<pre><code># Supported placeholders in commands:
 #   %player% is replaced with the player name.
 #   %uuid% is replaced with the player's uuid.
 #
 # For example, if you want to delete the playerdata in special plugin:
-#  ExamplePlugin1: 
-#    enable: false
-#    olderThan: 90
-#    Source:
-#    - plugins\ExanplePlugin1\userdata\%uuid%.yml
-#    bypass-permission: playerdataplus.bypass.exampleplugin1
+# ExamplePlugin1:
+#   enable: false
+#   olderThan: 90
+#   Source:
+#   - plugins\ExanplePlugin1\userdata\%uuid%.yml
+#   bypass-permission: playerdataplus.bypass.exampleplugin1
 #
-# Using commands to delete the data from database. Very useful in MySQL database. 
-#  ExamplePlugin2: 
-#    enable: false
-#    olderThan: 90
-#    remove-command:
-#    - /exampleplugin2 purge %player%
-#    bypass-permission: playerdataplus.bypass.exampleplugin2
+# Using commands to delete the data from database. Very useful in MySQL database.
+# ExamplePlugin2:
+#   enable: false
+#   olderThan: 90
+#   remove-command:
+#   - /exampleplugin2 purge %player%
+#   bypass-permission: playerdataplus.bypass.exampleplugin2
 
-updater:
-  checkForUpdates: true
-  notifyOnJoin: true
+# This is used to determine what version of the config you are using.
+# Please do not change this as it may cause issues with your config.
+config-Version: 1
 
-# You can using command /pp remove <name/all> to remove the data if you disable the auto-clean.  
+Language: 'English'
+CheckForUpdates: true
+Log-Coloration: true
+Debugging-Mode: false
+
+# You can using command /pp remove  to remove the data if you disable the auto-clean.
 auto-clean:
   enable: false
   notifyOnSuccess: true
-  
-# You can add any plugin you want.  
+
+# The permisssion to  bypass the old data purging.
+bypass-permission: playerdataplus.bypasspurge
+
+#These are optional dependencies, only change these if you are looking to use them in conjunction with ItemJoin, changing the values will require a server restart.
+Vault: true
+PlaceholderAPI: true
+
+# You can add any plugin you want.
 clean:
   logs:
     enable: false
@@ -40,47 +51,44 @@ clean:
     - world\playerdata\%uuid%.dat
     - world\stats\%uuid%.json
     - world\Advancements\%uuid%.json
-    bypass-permission: playerdataplus.bypass.playerdata
   Essentials:
     enable: false
     olderThan: 90
     Source:
     - plugins\Essentials\userdata\%uuid%.yml
-    bypass-permission: playerdataplus.bypass.essentials
   CMI:
     enable: false
     olderThan: 90
     remove-command:
     - '/cmi removeuser %uuid%'
-    bypass-permission: playerdataplus.bypass.essentials
-  MySQLPlayerDataBridge: 
+  MySQLPlayerDataBridge:
     enable: false
     olderThan: 90
     remove-command:
     - '/mpdb delete %player%'
-    bypass-permission: playerdataplus.bypass.mysqlplayerdatabridge
   McMMO:
     enable: false
     olderThan: 90
     remove-command:
     - '/mcremove %player%'
-    bypass-permission: playerdataplus.bypass.mcmmo
   Mycommand:
     enable: false
     olderThan: 90
     remove-command:
     - '/mycmd-playerdata deleteaccount %uuid%'
-    bypass-permission: playerdataplus.bypass.mycommand
   SkinsRestorer:
     enable: false
     olderThan: 90
     remove-command:
     - '/sr drop %player%'
-    bypass-permission: playerdataplus.bypass.skinsrestorer
   Houses:
     enable: false
     olderThan: 90
     remove-command:
     - '/house delete %player%'
-    bypass-permission: playerdataplus.bypass.houses
+  SuperProtect:
+    enable: false
+    olderThan: 90
+    remove-command:
+    - '/protect purge %player%'
 </code></pre>
