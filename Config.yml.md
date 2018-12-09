@@ -31,9 +31,6 @@ auto-clean:
 #Player expiration time without login
 expire-time: 90
 
-# The permisssion to  bypass the old data purging.
-bypass-permission: playerdataplus.bypasspurge
-
 # You can add any plugin if you want.
 clean:
   Logs:
