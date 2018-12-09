@@ -1,94 +1,88 @@
-<pre><code># Supported placeholders in commands:
+<pre><code>
+# Supported placeholders in commands:
 #   %player% is replaced with the player name.
 #   %uuid% is replaced with the player's uuid.
 #
-# For example, if you want to delete the playerdata in special plugin:
-# ExamplePlugin1:
+# For example, if you want to delete expire playerdata in special plugin:
+# ExamplePlugin:
 #   enable: false
-#   olderThan: 90
-#   Source:
+#   older-than: 90
+#   source:
 #   - plugins\ExanplePlugin1\userdata\%uuid%.yml
-#   bypass-permission: playerdataplus.bypass.exampleplugin1
 #
 # Using commands to delete the data from database. Very useful in MySQL database.
-# ExamplePlugin2:
+# ExamplePlugin:
 #   enable: false
-#   olderThan: 90
+#   older-than: 90
 #   remove-command:
 #   - /exampleplugin2 purge %player%
-#   bypass-permission: playerdataplus.bypass.exampleplugin2
 
-# This is used to determine what version of the config you are using.
-# Please do not change this as it may cause issues with your config.
-config-Version: 1
+# Don't touch.
+config-version: 1
 
-Language: 'English'
-CheckForUpdates: true
-Log-Coloration: true
-Debugging-Mode: false
+language: 'English'
+check-updates: true
+log-coloration: true
+debug-mode: false
 
 # You can using command /pp remove  to remove the data if you disable the auto-clean.
 auto-clean:
   enable: false
-  notifyOnSuccess: true
+  notify-on-success: true
 
 # The permisssion to  bypass the old data purging.
 bypass-permission: playerdataplus.bypasspurge
 
-#These are optional dependencies, only change these if you are looking to use them in conjunction with ItemJoin, changing the values will require a server restart.
-Vault: true
-PlaceholderAPI: true
-
-# You can add any plugin you want.
+# You can add any plugin if you want.
 clean:
-  logs:
+  Logs:
     enable: false
-    olderThan: 30
-  playerdata:
+    older-than: 30
+  Playerdata:
     enable: false
-    olderThan: 90
-    Source:
+    older-than: 90
+    source:
     - world\playerdata\%uuid%.dat
     - world\stats\%uuid%.json
     - world\Advancements\%uuid%.json
   Essentials:
     enable: false
-    olderThan: 90
-    Source:
+    older-than: 90
+    source:
     - plugins\Essentials\userdata\%uuid%.yml
   CMI:
     enable: false
-    olderThan: 90
+    older-than: 90
     remove-command:
     - '/cmi removeuser %uuid%'
   MySQLPlayerDataBridge:
     enable: false
-    olderThan: 90
+    older-than: 90
     remove-command:
     - '/mpdb delete %player%'
   McMMO:
     enable: false
-    olderThan: 90
+    older-than: 90
     remove-command:
     - '/mcremove %player%'
   Mycommand:
     enable: false
-    olderThan: 90
+    older-than: 90
     remove-command:
     - '/mycmd-playerdata deleteaccount %uuid%'
   SkinsRestorer:
     enable: false
-    olderThan: 90
+    older-than: 90
     remove-command:
     - '/sr drop %player%'
   Houses:
     enable: false
-    olderThan: 90
+    older-than: 90
     remove-command:
     - '/house delete %player%'
   SuperProtect:
     enable: false
-    olderThan: 90
+    older-than: 90
     remove-command:
-    - '/protect purge %player%'
+    - '/protect admin player %Player% delete confirm'
 </code></pre>
