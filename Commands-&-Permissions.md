@@ -3,7 +3,7 @@
 * **/playerdataplus version**
 * **/playerdataplus reload**
 > 
-* **/playerdataplus list** - shows list of clean plugin status
+* **/playerdataplus list** - shows list of clean plugin status from config
 * **/playerdataplus enable <pluginName/all>**
 * **/playerdataplus disable <pluginName/all>**
 > 
