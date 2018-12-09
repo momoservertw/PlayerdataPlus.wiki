@@ -1,5 +1,4 @@
-<pre><code>
-# Supported placeholders in commands:
+<pre><code># Supported placeholders in commands:
 #   %player% is replaced with the player name.
 #   %uuid% is replaced with the player's uuid.
 #
@@ -30,6 +29,9 @@ auto-clean:
   enable: false
   notify-on-success: true
 
+#Player expiration time without login
+expire-time: 90
+
 # The permisssion to  bypass the old data purging.
 bypass-permission: playerdataplus.bypasspurge
 
@@ -40,49 +42,44 @@ clean:
     older-than: 30
   Playerdata:
     enable: false
-    older-than: 90
     source:
     - world\playerdata\%uuid%.dat
     - world\stats\%uuid%.json
     - world\Advancements\%uuid%.json
+  Authme:
+    enable: false
+    remove-command:
+    - '/authme purgeplayer %player%'
   Essentials:
     enable: false
-    older-than: 90
     source:
     - plugins\Essentials\userdata\%uuid%.yml
   CMI:
     enable: false
-    older-than: 90
     remove-command:
     - '/cmi removeuser %uuid%'
   MySQLPlayerDataBridge:
     enable: false
-    older-than: 90
     remove-command:
     - '/mpdb delete %player%'
   McMMO:
     enable: false
-    older-than: 90
     remove-command:
     - '/mcremove %player%'
   Mycommand:
     enable: false
-    older-than: 90
     remove-command:
     - '/mycmd-playerdata deleteaccount %uuid%'
   SkinsRestorer:
     enable: false
-    older-than: 90
     remove-command:
     - '/sr drop %player%'
   Houses:
     enable: false
-    older-than: 90
     remove-command:
     - '/house delete %player%'
   SuperProtect:
     enable: false
-    older-than: 90
     remove-command:
     - '/protect admin player %Player% delete confirm'
 </code></pre>
