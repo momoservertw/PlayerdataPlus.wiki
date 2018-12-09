@@ -14,3 +14,4 @@
  
 # Permisssions
 1. playerdataplus.admin
+2. playerdataplus.bypasspurge
