@@ -15,10 +15,10 @@
 * **/playerdataplus enable \<pluginName/all>**
 * **/playerdataplus disable \<pluginName/all>**
 > 
-* **/playerdataplus addplugin \<name>** - check the date the player last logged in
-* **/playerdataplus delplugin \<name>** - shows list of expire players
-* **/playerdataplus source \<playerName>** - starting the cleaning task
-* **/playerdataplus command \<pluginName>** - removes user from a database 
+* **/playerdataplus addplugin \<pluginName>** - add a plugin in config
+* **/playerdataplus delplugin \<pluginName>** - delete a plugin in config
+* **/playerdataplus source \<pluginName> <source>** - setting the purging source path for a plugin
+* **/playerdataplus command \<pluginName> <command1;command2...>** - setting the purging commands for a plugin
  
 # Permisssions
 1. playerdataplus.admin
