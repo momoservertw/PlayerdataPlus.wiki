@@ -1,6 +1,8 @@
 # Commands
 * **/playerdataplus help**
 * **/playerdataplus help 2**
+* **/playerdataplus help 3**
+> 
 * **/playerdataplus version**
 * **/playerdataplus reload**
 * **/playerdataplus update**
