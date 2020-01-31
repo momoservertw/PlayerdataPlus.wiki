@@ -8,6 +8,6 @@
 * **[Permissions](https://github.com/momoservertw/PlayerdataPlus/wiki/Permissions)**
 
 ## **Feature**
-* **[Spawn](https://github.com/momoservertw/PlayerdataPlus/wiki/Spawn)**
+* **[Clean](https://github.com/momoservertw/PlayerdataPlus/wiki/Clean)**
 ## **Other**
 * **[PlaceHolders](https://github.com/momoservertw/PlayerdataPlus/wiki/Placeholders)**
