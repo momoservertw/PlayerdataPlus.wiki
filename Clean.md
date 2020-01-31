@@ -37,12 +37,12 @@ Default-Settings:
 * **Time** - The default expiration days
 * **Log** - Log the delete action in folder "Log".
 * **Auto-Clean**
-  * **Enable** - Enable theAuto-Clean feature. It will automatic purge the old data when the server is starting.
+  * **Enable** - Enable the "Auto-Clean" feature. It will automatic purge the old data when the server is starting.
   * **Notify** - Print the message in the console.
 * **Backup**
-  * **Enable** - Enable the Backup feature. It will backup the data before deleted it. It only support mode "source" and some [Dependence​](https://github.com/momoservertw/PlayerdataPlus/wiki/Dependence) plugins.
+  * **Enable** - Enable the "Backup" feature. It will backup the data before deleted it. It only support mode "source" and some [Dependence​](https://github.com/momoservertw/PlayerdataPlus/wiki/Dependence) plugins.
   * **Mode** - The backup folder, support: **plugin, custom**
-  * **Custom-Path** - If you set the Mode to "custom", you can set this option like "C:\%title%"
+  * **Custom-Path** - The custom save path. If you set the Mode to "custom", you can set this option like "C:\%title%"
   * **Name** - The name of the backup file.
   * **To-Zip** - Compress the file to zip.
 ***
@@ -94,6 +94,9 @@ Regions:
   #  - 'world -1.1'
   #  - 'world -1.18'
 ```
+* **Regenerate** - Regenerate the delete regions.
+* **Worlds** - The checking world list.
+* **Ignore-Regions** - The ignore regions.
 ***
 ## Plugins
 ### 1. AuthMe
@@ -122,7 +125,7 @@ MySQLPlayerDataBridge:
 ```
 ### 4. MyCommand
 Need: [MyCommand](https://dev.bukkit.org/projects/mycommand)  
-Purge the player data.
+Purge the player data and useless variables from player data.
 ```
 MyCommand:
   Enable: false
@@ -132,6 +135,7 @@ MyCommand:
     - b
     - c
 ```
+* **Variables** - The variables from MyCommand's player data.
 ### 5. SkinsRestorer
 Need: [SkinsRestorer](https://www.spigotmc.org/resources/skinsrestorer.2124/)  
 Purge the player skins cache.
