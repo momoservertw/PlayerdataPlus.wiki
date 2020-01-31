@@ -152,6 +152,30 @@ ChatControlPro:
   Enable: false
   Mode: API
 ```
+### 7. DiscordSRV
+Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/)  
+Unlink the discord accounts.
+```
+DiscordSRV:
+  Enable: false
+  Mode: API
+```
+### 8. LuckPerms
+Need: [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)  
+Purge the player permissions and groups.
+```
+LuckPerms:
+  Enable: false
+  Mode: API
+```
+### 9. MyPet
+Need: [MyPet](https://www.spigotmc.org/resources/mypet.12725/)  
+Purge the player's pet data.
+```
+MyPet:
+  Enable: false
+  Mode: API
+```
 ***
 ## Examples
 ### 1. Custom-Example1
