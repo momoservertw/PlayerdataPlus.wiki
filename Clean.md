@@ -172,3 +172,4 @@ Custom-Example2:
   Command:
     - "customplugin removeuser %player%"
 ```
+***
