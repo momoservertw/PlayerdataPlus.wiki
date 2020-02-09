@@ -15,8 +15,9 @@ Clean the old data and improve the server's performance.
   -  [5. SkinsRestorer](#5-SkinsRestorer)
   -  [6. ChatControlPro](#6-ChatControlPro)
 - [Custom](#Custom)
-  -  [1. Custom-Example1](#1-Custom-Example1)
-  -  [2. Custom-Example2](#2-Custom-Example2)
+  -  [1. Log-Example](#1-Log-Example)
+  -  [2. Playerdata-Example](#2-Playerdata-Example)
+  -  [3. Player-Example](#2-Player-Example)
 ***
 ## Settings
 ```
@@ -144,6 +145,18 @@ MyPet:
 ```
 ***
 ## Custom
+* **Expiry-Type**
+  * **modify** - The target's last modified date.
+  * **login** - The target player's last login date. If you have [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/), it will check the AuthMe's last login time.
+* **Check-Target**
+  * **file** - The files in the path.
+  * **file-player** - The files in the path.
+  * **file-uuid** - The files in the path.
+  * **player** - The player names in the server.
+  * **uuid** - The player UUIDs in the server.
+  * **authme** - The player list in the Authme database.
+* **Paths** - The target's source paths. If the path contains placeholder "%player%"and "%uuid%", it will
+* **File-formats** - The target's file format.
 ### 1. Log-Example
 ```
 Log-Example:
@@ -177,16 +190,4 @@ Player-Example:
   Commands:
     - "customplugin removeuser %player%"
 ```
-* **Expiry-Type**
-  * **modify** - The target's last modified date.
-  * **login** - The target player's last login date. If you have [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/), it will check the AuthMe's last login time.
-* **Check-Target**
-  * **file** - The files in the path.
-  * **file-player** - The files in the path.
-  * **file-uuid** - The files in the path.
-  * **player** - The player names in the server.
-  * **uuid** - The player UUIDs in the server.
-  * **authme** - The player list in the Authme database.
-* **Paths** - The target's source paths. If the path contains placeholder "%player%"and "%uuid%", it will
-* **File-formats** - The target's file format.
 ***
