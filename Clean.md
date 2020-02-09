@@ -66,11 +66,9 @@ Regions:
     - world
     - world_nether
     - world_the_end
-  Ignore-Regions:
-    - 'world 0.0'
-    - 'world 0.-1'
-    - 'world -1.0'
-    - 'world -1.-1'
+  Ignore-Regions: []
+  #  - 'world -1.1'
+  #  - 'world -1.18'
 ```
 * **Regenerate** - Regenerate the delete regions.
 * **Worlds** - The checking world list.
@@ -148,12 +146,12 @@ MyPet:
 ***
 ## Custom
 * **Expiry-Type**
-  * **modify** - The target file's last modified date.
+  * **modify** - The target's last modified date.
   * **login** - The target player's last login date. If you have [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/), it will check the AuthMe's last login time.
 * **Check-Target**
   * **file** - The files in the path.
-  * **file-player** - The player files in the path.
-  * **file-uuid** - The player uuid files in the path.
+  * **file-player** - The files in the path.
+  * **file-uuid** - The files in the path.
   * **player** - The player names in the server.
   * **uuid** - The player UUIDs in the server.
   * **authme** - The player list in the Authme database.
