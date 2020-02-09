@@ -1,5 +1,6 @@
 Clean the old data and improve the server's performance.
-> Player bypass permission: playerdataplus.bypass.clean
+> Bypass permission: playerdataplus.bypass.clean.* | playerdataplus.bypass.clean.TYPE <-(all small case)
+> For example, playerdataplus.bypass.clean.playerdata.
 ***
 **Index:**  
 - [Settings](#Settings)
