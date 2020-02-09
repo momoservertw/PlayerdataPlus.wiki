@@ -11,4 +11,4 @@
 * **[Clean](https://github.com/momoservertw/PlayerdataPlus/wiki/Clean)**
 ## **Other**
 * **[PlaceHolders](https://github.com/momoservertw/PlayerdataPlus/wiki/Placeholders)**
-* **[Custom Groups](https://github.com/momoservertw/PlayerdataPlus/wiki/Custom-Groups)**
+* **[Custom Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Custom-Commands)**
