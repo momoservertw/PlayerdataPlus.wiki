@@ -2,7 +2,7 @@ Clean the old data and improve the server's performance.
 > Player bypass permission: playerdataplus.bypass.clean
 ***
 **Index:**  
-- [Default-Settings](#Default-Settings)
+- [-Settings](#Settings)
 - [Server](#Server)
   -  [1. Logs](#1-Logs)
   -  [2. Playerdata](#2-Playerdata)
@@ -18,8 +18,7 @@ Clean the old data and improve the server's performance.
   -  [1. Custom-Example1](#1-Custom-Example1)
   -  [2. Custom-Example2](#2-Custom-Example2)
 ***
-## Default-Settings
-The default settings if you don't add any custom options.
+## Settings
 ```
 Settings:
   Expiry-Days: 60
@@ -55,12 +54,6 @@ Logs:
 ```
 Playerdata:
   Enable: false
-  Mode: source
-  Target: uuid
-  Path:
-    - "world\playerdata\%uuid%.dat"
-    - "world\stats\%uuid%.json"
-    - "world\Advancements\%uuid%.json"
 ```
 ### 3. Regions
 If you have [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/), you can add custom flag "bypasspurge" to bypass the purge event.
