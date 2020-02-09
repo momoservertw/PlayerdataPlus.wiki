@@ -29,16 +29,16 @@ Settings:
   Backup:
     Enable: true
     Mode: 'plugin'
-    Custom-Path: 'C:\\Backup'
+    Custom-Path: 'C:\Backup'
     Name-Format: 'yyyy-MM-dd'
     To-Zip: true
 ```
-* **Expiry-Days** - The expiration days of the data or.
+* **Expiry-Days** - The expiration days of the data.
 * **Log** - Log the cleaned list.
 * **Auto-Clean**
   * **Enable** - Enable the "Auto-Clean" feature. It will automatic purge the old data when the server is starting.
 * **Backup**
-  * **Enable** - Enable the "Backup" feature. It will backup the data before deleted it. It only support mode "source" and some [Dependence​](https://github.com/momoservertw/PlayerdataPlus/wiki/Dependence) plugins.
+  * **Enable** - It will backup the data files. Only support Check-Target "file", "file-player", "file-uuid", and some [Dependence​](https://github.com/momoservertw/PlayerdataPlus/wiki/Dependence) plugins.
   * **Mode** - The backup folder, support: **plugin, custom**
   * **Custom-Path** - The custom backup path like "C:\Backup". You need to set the Mode to "custom".
   * **Name-Format** - The name of the backup folder.
