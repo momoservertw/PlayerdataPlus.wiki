@@ -14,36 +14,35 @@ Clean the old data and improve the server's performance.
   -  [4. MyCommand](#4-MyCommand)
   -  [5. SkinsRestorer](#5-SkinsRestorer)
   -  [6. ChatControlPro](#6-ChatControlPro)
-- [Examples](#Examples)
+- [Custom](#Custom)
   -  [1. Custom-Example1](#1-Custom-Example1)
   -  [2. Custom-Example2](#2-Custom-Example2)
 ***
 ## Default-Settings
 The default settings if you don't add any custom options.
 ```
-Default-Settings:
-  Time: 60
+Settings:
+  Expiry-Days: 60
   Log: true
+  Check-Type: Authme
   Auto-Clean:
-    Enable: true
-    Notify: true
+    Enable: false
   Backup:
     Enable: true
     Mode: 'plugin'
-    Custom-Path: '%title%'
-    Name: 'yyyy-MM-dd HH-mm-ss'
+    Custom-Path: 'C:\\Backup'
+    Name-Format: 'yyyy-MM-dd'
     To-Zip: true
 ```
-* **Time** - The default expiration days
-* **Log** - Log the delete action in folder "Log".
+* **Expiry-Days** - The expiration days of the data or.
+* **Log** - Log the cleaned list.
 * **Auto-Clean**
   * **Enable** - Enable the "Auto-Clean" feature. It will automatic purge the old data when the server is starting.
-  * **Notify** - Print the message in the console.
 * **Backup**
   * **Enable** - Enable the "Backup" feature. It will backup the data before deleted it. It only support mode "source" and some [Dependence​](https://github.com/momoservertw/PlayerdataPlus/wiki/Dependence) plugins.
   * **Mode** - The backup folder, support: **plugin, custom**
-  * **Custom-Path** - The custom save path. If you set the Mode to "custom", you can set this option like "C:\%title%"
-  * **Name** - The name of the backup file.
+  * **Custom-Path** - The custom backup path like "C:\Backup". You need to set the Mode to "custom".
+  * **Name-Format** - The name of the backup folder.
   * **To-Zip** - Compress the file to zip.
 ***
 ## Server
@@ -51,24 +50,7 @@ Default-Settings:
 ```
 Logs:
   Enable: false
-  Mode: source
-  Target: file
-  Path:
-    - "logs"
-  File-formats:
-    - "log"
-    - "gz"
 ```
-* **Delete-Mode**
-  * **API** - Only support the [Dependence​](https://github.com/momoservertw/PlayerdataPlus/wiki/Dependence) plugins.
-  * **source** - Delete the target data from the path.
-  * **command** - Execute commands to each target data.
-* **Target**
-  * **file** - The files in the path. It will check the file's last modified date.
-  * **player** - The player names in the server. It will check the player's last login date. If you have [MySQLPlayerDataBridge](https://www.spigotmc.org/resources/mysql-player-data-bridge.8117/), it will check the players from it and then check the server's player data.
-  * **uuid** - The plauer uuids in the server. It will check the player's last login date. If you have [MySQLPlayerDataBridge](https://www.spigotmc.org/resources/mysql-player-data-bridge.8117/), it will check the players from it and then check the server's player data.
-* **Paths** - The target data's paths. You should select a folder if the target is "file".
-* **File-formats** - The target data's file format.
 ### 2. Playerdata
 ```
 Playerdata:
@@ -105,7 +87,6 @@ Purge the player accounts.
 ```
 AuthMe:
   Enable: false
-  Mode: API
 ```
 ### 2. CMI
 Need: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)  
@@ -113,7 +94,6 @@ Purge the player data.
 ```
 CMI:
   Enable: false
-  Mode: API
 ```
 ### 3. MySQLPlayerDataBridge
 Need: [MySQLPlayerDataBridge](https://www.spigotmc.org/resources/mysql-player-data-bridge.8117/)  
@@ -121,7 +101,6 @@ Purge the player data between servers.
 ```
 MySQLPlayerDataBridge:
   Enable: false
-  Mode: API
 ```
 ### 4. MyCommand
 Need: [MyCommand](https://dev.bukkit.org/projects/mycommand)  
@@ -129,7 +108,6 @@ Purge the player data and useless variables from player data.
 ```
 MyCommand:
   Enable: false
-  Mode: API
   Variables:
     - a
     - b
@@ -142,7 +120,6 @@ Purge the player skins cache.
 ```
 SkinsRestorer:
   Enable: false
-  Mode: API
 ```
 ### 6. ChatControlPro
 Need: [ChatControlPro](https://www.spigotmc.org/resources/chatcontrol%E2%84%A2-the-ultimate-chat-plugin-500-000-downloads-1-2-5-1-14-4.271/)  
@@ -150,7 +127,6 @@ Purge the player settings like "ignore list" or warning points for violating rul
 ```
 ChatControlPro:
   Enable: false
-  Mode: API
 ```
 ### 7. DiscordSRV
 Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/)  
@@ -158,7 +134,6 @@ Unlink the discord accounts.
 ```
 DiscordSRV:
   Enable: false
-  Mode: API
 ```
 ### 8. LuckPerms
 Need: [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)  
@@ -166,7 +141,6 @@ Purge the player permissions and groups.
 ```
 LuckPerms:
   Enable: false
-  Mode: API
 ```
 ### 9. MyPet
 Need: [MyPet](https://www.spigotmc.org/resources/mypet.12725/)  
@@ -174,10 +148,9 @@ Purge the player's pet data.
 ```
 MyPet:
   Enable: false
-  Mode: API
 ```
 ***
-## Examples
+## Custom
 ### 1. Custom-Example1
 ```
 Custom-Example:
@@ -196,4 +169,15 @@ Custom-Example2:
   Command:
     - "customplugin removeuser %player%"
 ```
+
+* **Delete-Mode**
+  * **API** - Only support the [Dependence​](https://github.com/momoservertw/PlayerdataPlus/wiki/Dependence) plugins.
+  * **source** - Delete the target data from the path.
+  * **command** - Execute commands to each target data.
+* **Target**
+  * **file** - The files in the path. It will check the file's last modified date.
+  * **player** - The player names in the server. It will check the player's last login date. If you have [MySQLPlayerDataBridge](https://www.spigotmc.org/resources/mysql-player-data-bridge.8117/), it will check the players from it and then check the server's player data.
+  * **uuid** - The plauer uuids in the server. It will check the player's last login date. If you have [MySQLPlayerDataBridge](https://www.spigotmc.org/resources/mysql-player-data-bridge.8117/), it will check the players from it and then check the server's player data.
+* **Paths** - The target data's paths. You should select a folder if the target is "file".
+* **File-formats** - The target data's file format.
 ***
