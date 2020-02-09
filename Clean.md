@@ -148,10 +148,10 @@ MyPet:
 * **Expiry-Type**
   * **modify** - The target's last modified date.
   * **login** - The target player's last login date. If you have [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/), it will check the AuthMe's last login time.
-* **Check-Target**
+* **Target**
   * **file** - The files in the path.
-  * **file-player** - The files in the path.
-  * **file-uuid** - The files in the path.
+  * **file-player** - The files of players in the path.
+  * **file-uuid** - The files of player's UUIDs in the path.
   * **player** - The player names in the server.
   * **uuid** - The player UUIDs in the server.
   * **authme** - The player list in the Authme database.
@@ -172,7 +172,7 @@ Log-Example:
 ### 2. Playerdata-Example
 ```
 Playerdata-Example:
-  Check-Target: file-uuid
+  Target: file-uuid
   Expiry-Type: modify
   Paths:
     - "world\playerdata"
