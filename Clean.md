@@ -2,7 +2,7 @@ Clean the old data and improve the server's performance.
 > Player bypass permission: playerdataplus.bypass.clean
 ***
 **Index:**  
-- [-Settings](#Settings)
+- [Settings](#Settings)
 - [Server](#Server)
   -  [1. Logs](#1-Logs)
   -  [2. Playerdata](#2-Playerdata)
@@ -75,7 +75,7 @@ Regions:
 ***
 ## Plugins
 ### 1. AuthMe
-Need: [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/)  
+Need: [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/)
 Purge the player accounts.
 ```
 AuthMe:
@@ -144,33 +144,49 @@ MyPet:
 ```
 ***
 ## Custom
-### 1. Custom-Example1
+### 1. Log-Example
 ```
-Custom-Example:
+Log-Example:
   Enable: false
-  Mode: source
-  Target: player
-  Path:
-    - "plugins\CustomPlugin\data\%player%"
+  Target: file
+  Expiry-Type: modify
+  Paths:
+    - "log"
+  File-formats:
+    - "log"
+    - "gz"
 ```
-### 2. Custom-Example2
+### 2. Playerdata-Example
 ```
-Custom-Example2:
+Playerdata-Example:
+  Check-Target: file-uuid
+  Expiry-Type: modify
+  Paths:
+    - "world\playerdata"
+    - "world_nether\playerdata"
+    - "world_the_end\playerdata"
+  File-formats:
+    - "dat"
+```
+### 3. Player-Example
+```
+Player-Example:
   Enable: false
-  Mode: command
-  Target: player
-  Command:
+  Check-Target: uuid
+  Expiry-Type: login
+  Commands:
     - "customplugin removeuser %player%"
 ```
-
-* **Delete-Mode**
-  * **API** - Only support the [Dependence​](https://github.com/momoservertw/PlayerdataPlus/wiki/Dependence) plugins.
-  * **source** - Delete the target data from the path.
-  * **command** - Execute commands to each target data.
-* **Target**
-  * **file** - The files in the path. It will check the file's last modified date.
-  * **player** - The player names in the server. It will check the player's last login date. If you have [MySQLPlayerDataBridge](https://www.spigotmc.org/resources/mysql-player-data-bridge.8117/), it will check the players from it and then check the server's player data.
-  * **uuid** - The plauer uuids in the server. It will check the player's last login date. If you have [MySQLPlayerDataBridge](https://www.spigotmc.org/resources/mysql-player-data-bridge.8117/), it will check the players from it and then check the server's player data.
-* **Paths** - The target data's paths. You should select a folder if the target is "file".
-* **File-formats** - The target data's file format.
+* **Expiry-Type**
+  * **modify** - The target's last modified date.
+  * **login** - The target player's last login date. If you have [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/), it will check the AuthMe's last login time.
+* **Check-Target**
+  * **file** - The files in the path.
+  * **file-player** - The files in the path.
+  * **file-uuid** - The files in the path.
+  * **player** - The player names in the server.
+  * **uuid** - The player UUIDs in the server.
+  * **authme** - The player list in the Authme database.
+* **Paths** - The target's source paths. If the path contains placeholder "%player%"and "%uuid%", it will
+* **File-formats** - The target's file format.
 ***
