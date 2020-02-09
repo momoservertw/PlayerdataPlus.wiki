@@ -147,16 +147,16 @@ MyPet:
 ## Custom
 * **Expiry-Type**
   * **modify** - The target's last modified date.
-  * **login** - The target player's last login date. If you have [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/), it will check the AuthMe's last login time.
+  * **login** - The target player's last login date. It only support when target is "player", "uuid", "authme", "file-player", and "file-uuid". If you have [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/), it will check the AuthMe's last login time.
 * **Target**
+  * **player** - Check all player names in the server.
+  * **uuid** - Check all player UUIDs in the server.
+  * **authme** - Check all players in the Authme database.
   * **file** - The files in the path.
-  * **file-player** - The files of players in the path.
-  * **file-uuid** - The files of player's UUIDs in the path.
-  * **player** - The player names in the server.
-  * **uuid** - The player UUIDs in the server.
-  * **authme** - The player list in the Authme database.
+  * **file-player** - The files of players in the path. And you can check their last login time or the bypass permission.
+  * **file-uuid** - The files of player's UUIDs in the path. And you can check their last login time or the bypass permission.
 * **Paths** - The target's source paths. If the path contains placeholder "%player%"and "%uuid%", it will
-* **File-formats** - The target's file format.
+* **File-formats** - The target's file format. It will ignore other file formats.
 ### 1. Log-Example
 ```
 Log-Example:
