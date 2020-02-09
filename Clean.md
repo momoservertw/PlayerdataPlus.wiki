@@ -61,12 +61,11 @@ Playerdata:
   Enable: false
 ```
 ### 3. Regions
-It will ignore clean the regions whick contains [Residences](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/). And you can add also custom flag "bypasspurge" to bypass the purge event if you disable the option "Residence-Bypass".
 ```
 Regions:
   Enable: false
+  Residence-Bypass: true
   Regenerate: false
-  Residence-Bypass: false
   Worlds:
     - world
     - world_nether
@@ -77,6 +76,7 @@ Regions:
     - 'world -1.0'
     - 'world -1.-1'
 ```
+* **Residence-Bypass** - Bypass clean the regions which contain [Residences](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/). And you can add also custom flag "bypassclean" to bypass the clean event if you disable the option "Residence-Bypass".
 * **Regenerate** - Regenerate the delete regions.
 * **Worlds** - The checking world list.
 * **Ignore-Regions** - The ignore regions.
