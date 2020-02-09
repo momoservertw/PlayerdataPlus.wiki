@@ -161,6 +161,7 @@ MyPet:
   * **file-uuid** - The files of player's UUIDs in the path. And you can check their last login time or the bypass permission.
 * **Paths** - The target's source paths. If the path contains placeholder "%player%"and "%uuid%", it will
 * **File-formats** - The target's file format. It will ignore other file formats.
+* **Commands** - Execute some commands. You can use it to purge the data. 
 ### 1. Log-Example
 ```
 Log-Example:
