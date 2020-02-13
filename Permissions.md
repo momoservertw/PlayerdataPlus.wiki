@@ -10,7 +10,7 @@ playerdataplus.* | Allows use all plugin feature and bypass any clean.
 playerdataplus.command.* | Allows use all [commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Commands).  
 playerdataplus.command.reload | Allows use the command - [/playerdataplus reload](https://github.com/momoservertw/PlayerdataPlus/wiki/Commands#playerdataplus-reload)  
 playerdataplus.command.version | Allows use the command - [/playerdataplus version](https://github.com/momoservertw/PlayeredataPlus/wiki/Commands#playerdataplus-version)  
-playerdataplus.bypass.* | Allows player to bypass features.
+playerdataplus.bypass.* | Allows player to bypass all features.
 playerdataplus.bypass.clean.* | Allows player to bypass all data clean.  
 playerdataplus.bypass.clean.TYPE | Allows player to bypass that data type. (lower case)  
 ***
