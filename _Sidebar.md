@@ -9,6 +9,3 @@
 
 ## **Feature**
 * **[Clean](https://github.com/momoservertw/PlayerdataPlus/wiki/Clean)**
-## **Other**
-* **[PlaceHolders - coming soon](https://github.com/momoservertw/PlayerdataPlus/wiki/Placeholders)**
-* **[Custom Commands - coming soon](https://github.com/momoservertw/PlayerdataPlus/wiki/Custom-Commands)**
