@@ -34,20 +34,20 @@ Settings:
   Backup:
     Enable: true
     Mode: 'plugin'
+    Folder-Name: 'Backup'
     Custom-Path: 'C:\Backup'
-    Name-Format: 'yyyy-MM-dd'
     To-Zip: true
 ```
 * **Expiry-Days** - The expiration days of the data.
-* **Log** - Log the cleaned list.
+* **Log** - Create a detail log file in plugin folder.
 * **Auto-Clean**
-  * **Enable** - Enable the "Auto-Clean" feature. It will automatic purge the old data when the server is starting.
+  * **Enable** - Automatic clean the old data when the server is starting.
 * **Backup**
-  * **Enable** - It will backup the data files. Only support Check-Target "file", "file-player", "file-uuid", and some [Dependence​](https://github.com/momoservertw/PlayerdataPlus/wiki/Dependence) plugins.
+  * **Enable** - Backup the data in plugin folder, it only support some data types.
   * **Mode** - The backup folder, support: **plugin, custom**
-  * **Custom-Path** - The custom backup path like "C:\Backup". You need to set the Mode to "custom".
-  * **Name-Format** - The name of the backup folder.
-  * **To-Zip** - Compress the file to zip.
+  * **Folder-Name** - The name of the backup folder.
+  * **Custom-Path** - Custom the backup path like "C:\Server". You need to set the Backup Mode to "custom".
+  * **To-Zip** - Compress the backup folder to zip.
 ***
 ## Server
 ### 1. Logs
@@ -76,13 +76,10 @@ Regions:
     - world
     - world_nether
     - world_the_end
-  Ignore-Regions:
-    - 'world 0.0'
-    - 'world 0.-1'
-    - 'world -1.0'
-    - 'world -1.-1'
+  Ignore-Regions: []
+  #  - 'world 8.8'
 ```
-* **Residence-Bypass** - Bypass clean the regions which contain [Residences](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/). And you can add custom flag "bypassclean" to bypass the clean event if you disable the option "Residence-Bypass".
+* **Residence-Bypass** - Bypass clean the regions which contain [Residences](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/). If you disable this option, you can still add the custom flag "bypassclean" to the residences to bypass the clean event.
 * **Regenerate** - Regenerate the delete regions. (Coming soon...)
 * **Worlds** - The checking world list.
 * **Ignore-Regions** - The ignore regions.
