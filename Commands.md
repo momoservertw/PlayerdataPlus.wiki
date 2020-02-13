@@ -7,7 +7,7 @@
 ***
 ### `/playerdataplus`
 Displays main command menu.
-### '/playerdataplus help'
+### `/playerdataplus help`
 To show command menu.
 ### `/playerdataplus reload`
 Reload the configuration.
