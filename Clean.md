@@ -11,14 +11,14 @@ Clean the old data and improve the server's performance.
   -  [1. Logs](#1-Logs)
   -  [2. Playerdata](#2-Playerdata)
   -  [3. Regions](#3-Regions)
-- [Plugins](#Plugins)
+- [Plugins](#Plugins-Coming-soon)
   -  [1. AuthMe](#1-AuthMe)
   -  [2. CMI](#2-CMI)
   -  [3. MySQLPlayerDataBridge](#3-MySQLPlayerDataBridge)
   -  [4. MyCommand](#4-MyCommand)
   -  [5. SkinsRestorer](#5-SkinsRestorer)
   -  [6. ChatControlPro](#6-ChatControlPro)
-- [Custom](#Custom)
+- [Custom](#Customs-Coming-soon)
   -  [1. Log-Example](#1-Log-Example)
   -  [2. Playerdata-Example](#2-Playerdata-Example)
   -  [3. Player-Example](#2-Player-Example)
@@ -53,19 +53,25 @@ Settings:
 ### 1. Logs
 ```
 Logs:
-  Enable: false
+ Enable: false
+ Expiry-Days: 90
+ Backup: true
 ```
+* **Enable** - The default is true.
+* **Expiry-Day** - You can specific the expiry day for each data.
+* **Backup** - You can disable the backup feature for each data. The default is true.
+***
 ### 2. Playerdata
 ```
 Playerdata:
   Enable: false
 ```
+***
 ### 3. Regions
 ```
 Regions:
   Enable: false
   Residence-Bypass: true
-  Regenerate: false
   Worlds:
     - world
     - world_nether
@@ -77,11 +83,11 @@ Regions:
     - 'world -1.-1'
 ```
 * **Residence-Bypass** - Bypass clean the regions which contain [Residences](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/). And you can add custom flag "bypassclean" to bypass the clean event if you disable the option "Residence-Bypass".
-* **Regenerate** - Regenerate the delete regions.
+* **Regenerate** - Regenerate the delete regions. (Coming soon...)
 * **Worlds** - The checking world list.
 * **Ignore-Regions** - The ignore regions.
 ***
-## Plugins
+## Plugins (Coming soon...)
 ### 1. AuthMe
 Need: [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/)
 Purge the player accounts.
@@ -151,7 +157,7 @@ MyPet:
   Enable: false
 ```
 ***
-## Custom
+## Custom (Coming-soon...)
 * **Expiry-Type**
   * **modify** - The target's last modified date.
   * **login** - The target player's last login date. It only support when target is "player", "uuid", "authme", "file-player", and "file-uuid". If you have [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/), it will check the AuthMe's last login time.
