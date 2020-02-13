@@ -4,7 +4,7 @@
 
 ![](https://imgur.com/rtucEp7.png)
 
-**Spigot:** [https://www.spigotmc.org/resources/playerdataplus.75169/)  
+**Spigot:** [https://www.spigotmc.org/resources/playerdataplus.75169/](https://www.spigotmc.org/resources/playerdataplus.75169/)  
 
 **Author:** [Momocraft](https://github.com/momoservertw)
 
