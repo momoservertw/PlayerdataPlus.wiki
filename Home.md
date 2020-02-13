@@ -8,6 +8,13 @@
 
 **Author:** [Momocraft](https://github.com/momoservertw)
 
+⟐ When your world file is too large, you want to delete areas that no one has visited recently.
+⟐ Or you want to clear the old player information, but do not want to delete the VIP player.
+➽ This plugin will be very useful for you.
+
+# You should back up your data before using this plugin.
+Deleting data has certain risks, and the author is not responsible for any loss of data.
+
 # Features​
 **1. Clean expired data.**
  - Logs
