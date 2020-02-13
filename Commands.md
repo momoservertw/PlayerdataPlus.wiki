@@ -8,11 +8,11 @@
 ### `/playerdataplus`
 Displays main command menu.
 ### `/playerdataplus help`
-To show command menu.
+Shows command menu.
 ### `/playerdataplus reload`
-Reload the configuration.
+Reloads the configuration.
 ### `/playerdataplus version`
-Check the plugin version and updates.
+Checks the plugin version and updates.
 ### `/playerdataplus clean`
-Clean the expired data.
+Cleans the expired data.
 ***
