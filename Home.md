@@ -16,27 +16,31 @@
 Deleting data has certain risks, and the author is not responsible for any loss of data.*  
   
 # Features​
-**1. Clean expired data.**
+**1. Clean expired data.**  
  - Logs
  - Playerdata
  - Advancements
  - Stats
  - Regions
+ - AuthMe - Clean up the old player accounts.
+ - CMI - Clean up the expired user with no bypass permission.
+ - DiscordSRV- Clean up the expired linked-accounts.
+  
+**2. Check the bypass permission for expired players.**  
+  
+**3. Auto cleanup the expired data when server is starting.**  
+  
+**4. Custom expiry days.**  
 
-**2. Check the bypass permission for expired players.**
-
-**3. Auto cleanup the expired data when server is starting.**
-
-**4. Custom expiry days.**
-
-**5. Backup system and compress the files.**
-You can change the backup folder name and custom the backup path.
+**5. Backup system and compress the files.**  
+You can change the backup folder name and custom  the backup path.  
+Support: Logs, Playerdata, Advancements, Stats, Regions
 
 **6. Create a detail log after clean the expired data.**
-
-**7. Support other plugins.**
-Residences - Bypass clean the regions which contain residences. And you can add custom flag "bypassclean" to bypass the clean event too.
-AuthMe - Check the player last login time. It is very useful if you are using BungeeCord.
+  
+**7. Support other plugins.**  
+[Residences  - Bypass clean the regions which contain residences. And you can add custom flag "bypassclean" to bypass the clean event too.
+[AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/) - Check the player last login time. It is very useful if you are using BungeeCord.
 More plugin support is coming soon.
   
   
