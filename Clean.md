@@ -26,6 +26,10 @@ Clean the old data and improve the server's performance.
 ***
 ## Settings
 ```
+Config-Version: 3
+Debugging: false
+Check-Updates: true
+
 Settings:
   Expiry-Days: 60
   Log: true
@@ -40,6 +44,9 @@ Settings:
     Custom-Path: 'C:\Backup'
     To-Zip: true
 ```
+* **Config-Version** - The version of this configuration. It will automatically generate a new one if this config is out date.
+* **Debugging** - If you want to see if the player data is out of date or bypassed, you can turn on the Debug mode.
+* **Check-Updates** - Check the plugin updates when server starting and an operator joined the game.
 * **Expiry-Days** - The expiration days of the data.
 * **Log** - Create a detail log file in plugin folder.
 * **Max-Clean-Per-Data** - It will clean up a limited amount of data once and then restart the clean process again. Set "0" to disable this feature.
