@@ -5,6 +5,7 @@
 * **[Dependence​](https://github.com/momoservertw/PlayerdataPlus/wiki/Dependence)**
 * **[Configuration](https://github.com/momoservertw/PlayerdataPlus/wiki/Configuration)**
 * **[Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Commands)**
+* **[Common problems](https://github.com/momoservertw/PlayerdataPlus/wiki/Common-problems)**
 * **[Permissions](https://github.com/momoservertw/PlayerdataPlus/wiki/Permissions)**
 
 ## **Feature**
