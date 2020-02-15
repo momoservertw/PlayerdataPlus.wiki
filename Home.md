@@ -41,7 +41,7 @@ Support: Logs, Playerdata, Advancements, Stats, Regions
 **7. Create a detail log after clean the expired data.**
   
 **8. Support other plugins.**  
-[Residences  - Bypass clean the regions which contain residences. And you can add custom flag "bypassclean" to bypass the clean event too.
+[Residences](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/) - Bypass clean the regions which contain residences. And you can add custom flag "bypassclean" to bypass the clean event too.  
 [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/) - Check the player last login time. It is very useful if you are using BungeeCord.
 More plugin support is coming soon.
   
