@@ -11,13 +11,14 @@ Clean the old data and improve the server's performance.
   -  [1. Logs](#1-Logs)
   -  [2. Playerdata](#2-Playerdata)
   -  [3. Regions](#3-Regions)
-- [Plugins](#Plugins-Coming-soon)
+- [Plugins](#Plugins)
   -  [1. AuthMe](#1-AuthMe)
   -  [2. CMI](#2-CMI)
-  -  [3. MySQLPlayerDataBridge](#3-MySQLPlayerDataBridge)
-  -  [4. MyCommand](#4-MyCommand)
-  -  [5. SkinsRestorer](#5-SkinsRestorer)
-  -  [6. ChatControlPro](#6-ChatControlPro)
+  -  [3. Discord](#3-CMI)
+  -  [4. MySQLPlayerDataBridge](#4-MySQLPlayerDataBridge-Coming-soon)
+  -  [5. MyCommand](#5-MyCommand-Coming-soon)
+  -  [6. SkinsRestorer](#6-SkinsRestorer-Coming-soon)
+  -  [7. ChatControlPro](#7-ChatControlPro-Coming-soon)
 - [Custom](#Customs-Coming-soon)
   -  [1. Log-Example](#1-Log-Example)
   -  [2. Playerdata-Example](#2-Playerdata-Example)
@@ -28,7 +29,8 @@ Clean the old data and improve the server's performance.
 Settings:
   Expiry-Days: 60
   Log: true
-  Check-Type: Authme
+  Max-Clean-Per-Data: 10000
+  Timeout-Warning: true
   Auto-Clean:
     Enable: false
   Backup:
@@ -40,6 +42,8 @@ Settings:
 ```
 * **Expiry-Days** - The expiration days of the data.
 * **Log** - Create a detail log file in plugin folder.
+* **Max-Clean-Per-Data** - It will clean up a limited amount of data once and then restart the clean process again. Set "0" to disable this feature.
+* **Timeout-Warning** - If your "timeout-time" setting in spigot.yml is too low, it may cause the server to restart in the middle of cleaning. Please set a higher number of seconds based on the number of server players, especially for the first time.
 * **Auto-Clean**
   * **Enable** - Automatic clean the old data when the server is starting.
 * **Backup**
@@ -84,7 +88,7 @@ Regions:
 * **Worlds** - The checking world list.
 * **Ignore-Regions** - The ignore regions.
 ***
-## Plugins (Coming soon...)
+## Plugins
 ### 1. AuthMe
 Need: [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/)
 Purge the player accounts.
@@ -99,14 +103,21 @@ Purge the player data.
 CMI:
   Enable: false
 ```
-### 3. MySQLPlayerDataBridge
+### 3. DiscordSRV
+Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/)  
+Unlink the discord accounts.
+```
+DiscordSRV:
+  Enable: false
+```
+### 4. MySQLPlayerDataBridge (Coming-soon...)
 Need: [MySQLPlayerDataBridge](https://www.spigotmc.org/resources/mysql-player-data-bridge.8117/)  
 Purge the player data between servers.
 ```
 MySQLPlayerDataBridge:
   Enable: false
 ```
-### 4. MyCommand
+### 5. MyCommand (Coming-soon...)
 Need: [MyCommand](https://dev.bukkit.org/projects/mycommand)  
 Purge the player data and useless variables from player data.
 ```
@@ -118,35 +129,28 @@ MyCommand:
     - c
 ```
 * **Variables** - The variables from MyCommand's player data.
-### 5. SkinsRestorer
+### 6. SkinsRestorer (Coming-soon...)
 Need: [SkinsRestorer](https://www.spigotmc.org/resources/skinsrestorer.2124/)  
 Purge the player skins cache.
 ```
 SkinsRestorer:
   Enable: false
 ```
-### 6. ChatControlPro
+### 7. ChatControlPro (Coming-soon...)
 Need: [ChatControlPro](https://www.spigotmc.org/resources/chatcontrol%E2%84%A2-the-ultimate-chat-plugin-500-000-downloads-1-2-5-1-14-4.271/)  
 Purge the player settings like "ignore list" or warning points for violating rules/actions.
 ```
 ChatControlPro:
   Enable: false
 ```
-### 7. DiscordSRV
-Need: [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/)  
-Unlink the discord accounts.
-```
-DiscordSRV:
-  Enable: false
-```
-### 8. LuckPerms
+### 8. LuckPerms (Coming-soon...)
 Need: [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)  
 Purge the player permissions and groups.
 ```
 LuckPerms:
   Enable: false
 ```
-### 9. MyPet
+### 9. MyPet (Coming-soon...)
 Need: [MyPet](https://www.spigotmc.org/resources/mypet.12725/)  
 Purge the player's pet data.
 ```
