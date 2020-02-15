@@ -1,6 +1,6 @@
 ```
 # --{ =-=-=-=-=-=-=-=-=-= PlayerdataPlus's Configuration Settings, by Momocraft =-=-=-=-=-=-=-=-=-= }--
-Config-Version: 1
+Config-Version: 3
 # If you want to see if the player data is out of date or bypassed, you can turn on the Debug mode.
 Debugging: false
 Check-Updates: true
@@ -12,6 +12,11 @@ Clean:
     Expiry-Days: 60
     # Create a detail log file in plugin folder.
     Log: true
+    # It will clean up a limited amount of data once and then restart the clean process again. Set "0" to disable this feature.
+    Max-Clean-Per-Data: 10000
+    # If your "timeout-time" setting in spigot.yml is too low, it may cause the server to restart in the middle of cleaning.
+    # Please set a higher number of seconds based on the number of server players, especially for the first time.
+    Timeout-Warning: true
     # Automatic clean the old data when the server is starting.
     Auto-Clean:
       Enable: false
@@ -50,6 +55,12 @@ Clean:
         - world_the_end
       Ignore-Regions: []
       #  - 'world 8.8'
+    AuthMe:
+      Enable: false
+    CMI:
+      Enable: false
+    DiscordSRV:
+      Enable: false
 
 Message:
   prefix: '&7[&dPlayerdataPlus&7]&r '
