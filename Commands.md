@@ -5,6 +5,7 @@
 - [/playerdataplus version](#playerdataplus-version)
 - [/playerdataplus clean](#playerdataplus-clean)
 ***
+＊<>: necessary, []: optional  
 ### `/playerdataplus`
 Displays main command menu.
 ### `/playerdataplus help`
