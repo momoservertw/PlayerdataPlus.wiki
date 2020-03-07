@@ -9,5 +9,6 @@
 * **[Permissions](https://github.com/momoservertw/PlayerdataPlus/wiki/Permissions)**
 ## **Feature**
 * **[Clean](https://github.com/momoservertw/PlayerdataPlus/wiki/Clean)**
+* **[Nick](https://github.com/momoservertw/PlayerdataPlus/wiki/Nick)**
 ## **Other**
 * **[Custom Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Custom-Commands)**
