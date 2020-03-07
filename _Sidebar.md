@@ -7,6 +7,7 @@
 * **[Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Commands)**
 * **[Common problems](https://github.com/momoservertw/PlayerdataPlus/wiki/Common-problems)**
 * **[Permissions](https://github.com/momoservertw/PlayerdataPlus/wiki/Permissions)**
-
 ## **Feature**
 * **[Clean](https://github.com/momoservertw/PlayerdataPlus/wiki/Clean)**
+## **Other**
+* **[Custom Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Custom-Commands)**
