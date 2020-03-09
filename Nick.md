@@ -13,52 +13,100 @@ Clean the old data and improve the server's performance.
   -  [2. Playerdata](#2-Playerdata)
   -  [3. Regions](#3-Regions)
 ***
-## Settings
+## Limits
+Format players' nick name and make chat messages more tidy.
 ```
-Config-Version: 3
-Debugging: false
-Check-Updates: true
-
-Settings:
-  Expiry-Days: 60
-  Log: true
-  Max-Clean-Per-Data: 10000
-  Timeout-Warning: true
-  Auto-Clean:
-    Enable: false
-  Backup:
-    Enable: true
-    Mode: 'plugin'
-    Folder-Name: 'Backup'
-    Custom-Path: 'C:\Backup'
-    To-Zip: true
+Limits:
+  Length: 8
+  Pure-Color: true
+  Black-List:
+    - fuck
+    - bitch
 ```
-* **Config-Version** - The version of this configuration. It will automatically generate a new one if this config is out date.
-* **Debugging** - If you want to see if the player data is out of date or bypassed, you can turn on the Debug mode.
-* **Check-Updates** - Check the plugin updates when server starting and an operator joined the game.
-* **Expiry-Days** - The expiration days of the data.
-* **Log** - Create a detail log file in plugin folder.
-* **Max-Clean-Per-Data** - It will clean up a limited amount of data once and then restart the clean process again. Set "0" to disable this feature.
-* **Timeout-Warning** - If your "timeout-time" setting in spigot.yml is too low, it may cause the server to restart in the middle of cleaning. Please set a higher number of seconds based on the number of server players, especially for the first time.
-* **Auto-Clean**
-  * **Enable** - Automatic clean the old data when the server is starting.
-* **Backup**
-  * **Enable** - Backup the data in plugin folder, it only support some data types.
-  * **Mode** - The backup folder, support: **plugin, custom**
-  * **Folder-Name** - The name of the backup folder.
-  * **Custom-Path** - Custom the backup path like "C:\Server". You need to set the Backup Mode to "custom".
-  * **To-Zip** - Compress the backup folder to zip.
+* **Length** - The input custom nick length. It does not include the regular formats in the configuration.  
+Bypass permission: playerdataplus.bypass.nick.length
+* **Pure-Color** - Prevent players input any color code in their nicks.  
+Bypass permission: playerdataplus.bypass.nick.purecolor
+* **Black-List** - Prevent players input some bad worlds in their nicks.  
+Bypass permission: playerdataplus.bypass.nick.blacklist
 ***
-## Server
-### 1. Logs
+## Formats
+Commands: /playerdataplus nick <nick> [color] [formatting] [player]
+More information: [https://github.com/momoservertw/PlayerdataPlus/wiki/Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Commands)
 ```
-Logs:
- Enable: false
- Expiry-Days: 90
- Backup: true
+Formats:
+  [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/):
+    Enable: false
+    Tablist-Update: true
+    On: "&%color%%nick%(%player%)"
+    Off: "&%color%%player%"
+  [NameTagEdit](https://www.spigotmc.org/resources/nametagedit.3836/):
+    Enable: false
+    On:
+      Prefix: "&%color%%nick% &f"
+      Suffix: ""
+    Off:
+      Prefix: "&%color%"
+      Suffix: ""
+  Commands: []
+  #  - /nick &%nick_color%%nick%(%player%)
+  Commands-Off: []
+  #  - /nick &%nick_color%%player%
 ```
-* **Enable** - The default is true.
-* **Expiry-Day** - You can specific the expiry day for each data.
-* **Backup** - You can disable the backup feature for each data. The default is true.
-
+* **CMI**
+  * **Enable** - Enable CMI nick formatting.
+  * **Tablist-Update** - Update the player name in tab list.
+  * **On** - The format of nick when players changed their nicks.
+  * **Off** - The format of nick  when players canceled their nicks.
+* **NameTagEdit**
+  * **Enable** - Enable NameTagEdit formatting.
+  * **Tablist-Update** - Update the player name in tab list.
+  * **On**
+    * **Prefix** - The format of name tag prefix when players changed their nicks.
+    * **Suffix** - The format of name tag suffix when players changed their nicks.
+  * **Off**
+    * **Prefix** - The format of name tag prefix when players canceled their nicks.
+    * **Suffix** - The format of name tag suffix when players canceled their nicks.
+* **Commands** - Executed custom command when players changed their nicks.  
+More information: [custom commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Custom-Commands)
+* **Commands-Cancel** - Executed custom command when players canceled their nicks.
+***
+## Groups
+```
+  Groups:
+    # The default nick color if player doesn't have any permission.
+    Default: "a"
+    # The default nick color for a player who has color permission. The highest number of group name will be chosen.
+    # Permission: playerdataplus.nick.color.GROUP
+    Custom:
+      0: "a"
+      1: "b"
+      2: "d"
+      3: "e"
+```
+* **** - 
+***
+## Colors-Correspond
+```
+  Colors:
+    # The input words of colors when players are using commands to custom their nicks' color.
+    # For example, /playerdataplus nick MyNick green
+    Correspond:
+      a: "green"
+      b: "aqua"
+      c: "red"
+      d: "light_purple"
+      e: "yellow"
+      f: "white"
+      0: "black"
+      1: "dark_blue"
+      2: "dark_green"
+      3: "dark_aqua"
+      4: "dark_red"
+      5: "dark_purple"
+      6: "gold"
+      7: "gray"
+      8: "dark_gray"
+      9: "blue"
+```
 ***
