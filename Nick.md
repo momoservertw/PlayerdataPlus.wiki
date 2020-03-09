@@ -1,19 +1,11 @@
 Format players' nicks and make chat messages more tidy.  
-Commands: /playerdataplus nick <nick> [color] [bypass] [player]  
-More information: [Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Commands)
-> Bypass permission:  
-> - playerdataplus.bypass.nick.*  
-> - playerdataplus.bypass.nick.length  
-> - playerdataplus.bypass.nick.purecolor  
-> - playerdataplus.bypass.nick.blacklist
-> - ...  
+More information: [Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Commands), [Permissions](https://github.com/momoservertw/PlayerdataPlus/wiki/Permissions)
 ***
 **Index:**  
-- [Settings](#Settings)
-- [Server](#Server)
-  -  [1. Logs](#1-Logs)
-  -  [2. Playerdata](#2-Playerdata)
-  -  [3. Regions](#3-Regions)
+- [Limits](#Limits)
+- [Formats](#Formats)
+- [Groups](#Groups)
+- [Colors Correspond](#Colors-Correspond)
 ***
 ## Limits
 The rule of nicks.
@@ -86,7 +78,7 @@ Groups:
 * **Default** - The default nick color if player doesn't have any permission.
 * **Custom** - The default nick color for a player who has color permission. The highest number of group name will be chosen.  
 ***
-## Colors-Correspond
+## Colors Correspond
 The input words of colors when players are using commands to custom their nicks' color.
 For example, /playerdataplus nick MyNick green
 ```
