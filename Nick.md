@@ -36,12 +36,12 @@ Limits:
 Formatting the nicks and adding player id in their nicks.  
 ```
 Formats:
-  [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/):
+  CMI:
     Enable: false
     Tablist-Update: true
     On: "&%color%%nick%(%player%)"
     Off: "&%color%%player%"
-  [NameTagEdit](https://www.spigotmc.org/resources/nametagedit.3836/):
+  NameTagEdit:
     Enable: false
     On:
       Prefix: "&%color%%nick% &f"
@@ -54,12 +54,12 @@ Formats:
   Commands-Off: []
   #  - /nick &%nick_color%%player%
 ```
-* **CMI**
+* **[CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)**
   * **Enable** - Enable CMI nick formatting.
-  * **Tablist-Update** - Update the player names in the tablist.
+  * **Tablist-Update** - Updates the player names in the tablist.
   * **On** - The format of nick when players changed their nicks.
   * **Off** - The format of nick when players canceled their nicks.
-* **NameTagEdit**
+* **[NameTagEdit](https://www.spigotmc.org/resources/nametagedit.3836/)**
   * **Enable** - Enable NameTagEdit formatting.
   * **On**
     * **Prefix** - The format of name tag prefix when players changed their nicks.
@@ -73,7 +73,7 @@ More information: [custom commands](https://github.com/momoservertw/PlayerdataPl
 ***
 ## Groups
 Define the player's default nick color.
-> Permission: playerdataplus.nick.color.GROUP`
+> Permission: playerdataplus.nick.color.GROUP
 ```
 Groups:
   Default: "a"
