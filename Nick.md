@@ -1,5 +1,5 @@
-Format players' nick name and make chat messages more tidy.  
-Commands: /playerdataplus nick <nick> [color] [formatting] [player]  
+Format players' nicks and make chat messages more tidy.  
+Commands: /playerdataplus nick <nick> [color] [bypass] [player]  
 More information: [Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Commands)
 > Bypass permission:  
 > - playerdataplus.bypass.nick.*  
@@ -29,7 +29,7 @@ Limits:
 `Bypass permission: playerdataplus.bypass.nick.length`
 * **Pure-Color** - Prevent players input any color code in their nicks.  
 `Bypass permission: playerdataplus.bypass.nick.purecolor`
-* **Black-List** - Prevent players input some bad worlds in their nicks.  
+* **Black-List** - Prevent players input some bad words in their nicks.  
 `Bypass permission: playerdataplus.bypass.nick.blacklist`
 ***
 ## Formats
