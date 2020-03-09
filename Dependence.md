@@ -32,6 +32,9 @@ Unlink the discord accounts.
 **11. [MyPet](https://www.spigotmc.org/resources/mypet.12725/)** - (softdepend)  
 *Purge the player's pet data. (coming soon)*  
 
+**12. [NameTagEdit](https://www.spigotmc.org/resources/nametagedit.3836/)** - (softdepend)  
+Formatting the player name tag.
+
 
 ＊Support [Spigot](https://www.spigotmc.org/) and [Paper](https://papermc.io/).  
 ***
