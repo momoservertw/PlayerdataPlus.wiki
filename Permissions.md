@@ -22,8 +22,10 @@ playerdataplus.bypass.nick.* | Allows player to bypass all nick limits.
 playerdataplus.bypass.nick.length | Allows player to bypass the nick length limit.  
 playerdataplus.bypass.nick.purecolor | Allows player to bypass the nick pure-color limit.  
 playerdataplus.bypass.nick.blacklist | Allows player to bypass the nick blacklist limit.  
-playerdataplus.nick.color.COLOR | Allows player to change his nick color.  
-playerdataplus.nick.group.GROUP | Define the player's default nick color.  
+playerdataplus.nick.color.* | Allows player to change all colors of nick.  
+playerdataplus.nick.color.COLOR | Allows player to change the color of nick.  
+playerdataplus.nick.group.* | Define the player's default nick color to the highest number of group name.  
+playerdataplus.nick.group.GROUP | Define the player's default nick color. The highest number of group name will be chosen.  
 ***
 ## Residence Flags
 This feature needs [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/).  
