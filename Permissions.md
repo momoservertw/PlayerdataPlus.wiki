@@ -10,9 +10,20 @@ playerdataplus.* | Allows use all plugin feature and bypass any clean.
 playerdataplus.command.* | Allows use all [commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Commands).  
 playerdataplus.command.reload | Allows use the command - [/playerdataplus reload](https://github.com/momoservertw/PlayerdataPlus/wiki/Commands#playerdataplus-reload)  
 playerdataplus.command.version | Allows use the command - [/playerdataplus version](https://github.com/momoservertw/PlayeredataPlus/wiki/Commands#playerdataplus-version)  
+playerdataplus.command.nick | Allows use the command - [/playerdataplus nick <nick>](https://github.com/momoservertw/PlayeredataPlus/wiki/Commands#playerdataplus-nick) 
+playerdataplus.command.nick.* | Allows use all nick commands.
+playerdataplus.command.nick.color | Allows use of command /playerdataplus nick <nick> [color].  
+playerdataplus.command.nick.bypass | Allows use of command /playerdataplus nick <nick> [bypass].  
+playerdataplus.command.nick.other | Allows use of command /playerdataplus nick <nick> [player].  
 playerdataplus.bypass.* | Allows player to bypass all features.
 playerdataplus.bypass.clean.* | Allows player to bypass all data clean.  
 playerdataplus.bypass.clean.TYPE | Allows player to bypass that type of data. (lower case)  
+playerdataplus.bypass.nick.* | Allows player to bypass all nick limits.  
+playerdataplus.bypass.nick.length | Allows player to bypass the nick length limit.  
+playerdataplus.bypass.nick.purecolor | Allows player to bypass the nick pure-color limit.  
+playerdataplus.bypass.nick.blacklist | Allows player to bypass the nick blacklist limit.  
+playerdataplus.nick.color.COLOR | Allows player to change his nick color.  
+playerdataplus.nick.group.GROUP | Define the player's default nick color.  
 ***
 ## Residence Flags
 This feature needs [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/).  
