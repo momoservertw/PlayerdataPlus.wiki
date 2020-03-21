@@ -3,10 +3,10 @@
 - [/playerdataplus help](#playerdataplus-help)
 - [/playerdataplus reload](#playerdataplus-reload)
 - [/playerdataplus version](#playerdataplus-version)
-- [/playerdataplus clean](#playerdataplus-clean)
-- [/playerdataplus nick](##playerdataplus-nick--color-bypass-player)
-- [/playerdataplus nick \<color\>](##playerdataplus-nick--color)
-- [/playerdataplus nick off](##playerdataplus-nick-off-player)
+- [/playerdataplus clean [type]](#playerdataplus-clean-type)
+- [/playerdataplus nick \<nickName\> [color] [bypass] [player]](#playerdataplus-nick--color-bypass-player)
+- [/playerdataplus nick \<color\>](#playerdataplus-nick-color)
+- [/playerdataplus nick off](#playerdataplus-nick-off-player)
 ***
 ＊<>: necessary, []: optional  
 ### /playerdataplus
@@ -28,7 +28,7 @@ Checks the plugin version and updates.
 Cleans the expired data.
 * **type** - The type of data.
 ***
-### /playerdataplus nick <nickName> [color] [bypass] [player]
+### /playerdataplus nick \<nickName\> [color] [bypass] [player]
 `Permission: playerdataplus.command.nick`  
 Changes and formats player's nick name.
 * **color** - Specifies the color of nick. Usable: 0\~9, a\~f, green, light_blue...  
@@ -39,7 +39,7 @@ Changes and formats player's nick name.
 * **player** - Changes a player's nick. You need to add his name at the end of the command. 
 `Permission: playerdataplus.command.nick.other`  
 ***
-### /playerdataplus nick <color>
+### /playerdataplus nick \<color\>
 `Permission: playerdataplus.command.nick`  
 `Permission: playerdataplus.command.nick.color`  
 `Permission: playerdataplus.command.color.COLOR`  
