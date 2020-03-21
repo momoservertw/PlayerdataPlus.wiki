@@ -4,7 +4,7 @@
 - [/playerdataplus reload](#playerdataplus-reload)
 - [/playerdataplus version](#playerdataplus-version)
 - [/playerdataplus clean [type]](#playerdataplus-clean-type)
-- [/playerdataplus nick \<nickName\> [color] [bypass] [player]](#playerdataplus-nick--color-bypass-player)
+- [/playerdataplus nick \<nickName\> [color] [bypass] [player]](#playerdataplus-nick-nickname-color-bypass-player)
 - [/playerdataplus nick \<color\>](#playerdataplus-nick-color)
 - [/playerdataplus nick off](#playerdataplus-nick-off-player)
 ***
