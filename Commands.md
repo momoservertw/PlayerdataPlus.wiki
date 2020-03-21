@@ -4,6 +4,9 @@
 - [/playerdataplus reload](#playerdataplus-reload)
 - [/playerdataplus version](#playerdataplus-version)
 - [/playerdataplus clean](#playerdataplus-clean)
+- [/playerdataplus nick](##playerdataplus-nick--color-bypass-player)
+- [/playerdataplus nick \<color\>](##playerdataplus-nick--color)
+- [/playerdataplus nick off](##playerdataplus-nick-off-player)
 ***
 ＊<>: necessary, []: optional  
 ### /playerdataplus
@@ -41,6 +44,7 @@ Changes and formats player's nick name.
 `Permission: playerdataplus.command.nick.color`  
 `Permission: playerdataplus.command.color.COLOR`  
 Changes the color of player's nick name.
+***
 ### /playerdataplus nick off [player]
 `Permission: playerdataplus.command.nick`  
 Cancels player's nick name and set it to default format.
