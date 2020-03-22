@@ -13,20 +13,18 @@ To execute custom commands. You can use this option in following features.
 * **broadcast** - sends the message to all players.  
 * **console** - executes the command by server.  
 
-> These command types can be executed by every player near the location.
-* **par-console** - executes the command by server.  
-* **par-op** - executes the player command as operator. It will bypass that command permission.  
-* **par-player** - executes the player command.  
-* **par-chat** - sends chat message from player.  
-* **par-message** - sends message to player.  
-* **par-bungee** - executes BungeeCord command. (need BungeeCord)  
-* **par-switch** sends player to another server. (need BungeeCord)  
+* **op** - executes the player command as operator. It will bypass that command permission.  
+* **player** - executes the player command.  
+* **chat** - sends chat message from player.  
+* **message** - sends message to player.  
+* **bungee** - executes BungeeCord command. (need BungeeCord)  
+* **switch** sends player to another server. (need BungeeCord)  
 
 ### Example
 ```
 Commands:
-  - "log: &e%spawner% spawner &cat %world%(%loc_x%, %loc_y%, %loc_z%) has been &eremoved&f, nearby players: &e%nearbyplayers%"
-  - "nearby-message: &e%spawner% spawner &fat %world%(%loc_x%, %loc_y%, %loc_z%) has been &eremoved&f."
-  - 'console: Say hi! This is a test message.'
-  - 'broadcast: hi! This is another test message.'
+  - "log: &eLog~"
+  - "player: msg %player% msg to %player%."
+  - 'console: Say hi! This is a console message.'
+  - 'broadcast: hi! This is a broadcast message.'
 ```
