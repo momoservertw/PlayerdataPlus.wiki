@@ -35,9 +35,9 @@ You can change the backup folder name and custom the backup path. Support: Logs,
 
 5. Nick formatting.
 Format players' nicks and make chat messages more tidy. Limits the nick length and the color. And automatically assign the color of a nickname by permission. Support CMI, NameTagEdit and custom commands!
+    
   
-  
-  
+***
 **GNU Lesser General Public License v3.0**
 Permissions of this copyleft license are conditioned on making available complete source code of licensed works and modifications under the same license or the GNU GPLv3. Copyright and license notices must be preserved. Contributors provide an express grant of patent rights. However, a larger work using the licensed work through interfaces provided by the licensed work may be distributed under different terms and without source code for the larger work.
 ***
