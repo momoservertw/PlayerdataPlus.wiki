@@ -31,14 +31,14 @@ Formats:
   CMI:
     Enable: false
     Tablist-Update: true
-    On: "&%color%%nick%(%player%)"
-    Off: "&%color%%player%"
+    "On": "&%color%%nick%(%player%)"
+    "Off": "&%color%%player%"
   NameTagEdit:
     Enable: false
-    On:
+    "On":
       Prefix: "&%color%%nick% &f"
       Suffix: ""
-    Off:
+    "Off":
       Prefix: "&%color%"
       Suffix: ""
   Commands: []
@@ -49,14 +49,14 @@ Formats:
 * **[CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)**
   * **Enable** - Enable CMI nick formatting.
   * **Tablist-Update** - Updates the player names in the tablist.
-  * **On** - The format of nick when players changed their nicks.
-  * **Off** - The format of nick when players canceled their nicks.
+  * **"On"** - The format of nick when players changed their nicks.
+  * **"Off"** - The format of nick when players canceled their nicks.
 * **[NameTagEdit](https://www.spigotmc.org/resources/nametagedit.3836/)**
   * **Enable** - Enable NameTagEdit formatting.
-  * **On**
+  * **"On"**
     * **Prefix** - The format of name tag prefix when players changed their nicks.
     * **Suffix** - The format of name tag suffix when players changed their nicks.
-  * **Off**
+  * **"Off"**
     * **Prefix** - The format of name tag prefix when players canceled their nicks.
     * **Suffix** - The format of name tag suffix when players canceled their nicks.
 * **Commands** - Executed custom commands when players changed their nicks.  
