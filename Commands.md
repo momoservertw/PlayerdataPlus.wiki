@@ -36,7 +36,7 @@ Changes and formats player's nick name.
 `Permission: playerdataplus.command.color.COLOR`  
 * **bypass** - Bypass the limits of formatting like length and block-list.  
 `Permission: playerdataplus.command.nick.bypass`  
-* **player** - Changes a player's nick. You need to add his name at the end of the command. 
+* **player** - Changes a player's nick.  
 `Permission: playerdataplus.command.nick.other`  
 ***
 ### /playerdataplus nick \<color\>
