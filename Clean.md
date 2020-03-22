@@ -31,6 +31,11 @@ Debugging: false
 Check-Updates: true
 
 Settings:
+  Offline-Player:
+    Priority-Order:
+      - LuckPerms
+      - CMI
+      - Playerdata
   Expiry-Days: 60
   Log: true
   Max-Clean-Per-Data: 10000
@@ -44,6 +49,8 @@ Settings:
     Custom-Path: 'C:\Backup'
     To-Zip: true
 ```
+* **Offline-Player**
+  * **Priority-Order** - The sequence of checking offline player permission.
 * **Config-Version** - The version of this configuration. It will automatically generate a new one if this config is out date.
 * **Debugging** - If you want to see if the player data is out of date or bypassed, you can turn on the Debug mode.
 * **Check-Updates** - Check the plugin updates when server starting and an operator joined the game.
