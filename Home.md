@@ -1,6 +1,6 @@
 # PlayerdataPlus
 ##  Minecraft server plugin
-***Clean the old player data and formatting nicknames. ***
+***Clean the old player data and formatting nicknames.***
 
 ![](https://imgur.com/rtucEp7.png)
 
