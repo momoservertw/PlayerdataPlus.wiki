@@ -12,4 +12,5 @@
 * **[Nick](https://github.com/momoservertw/PlayerdataPlus/wiki/Nick)**
 * **[Player Status](https://github.com/momoservertw/PlayerdataPlus/wiki/Player-Status)**
 ## **Other**
+* ** [Location](https://github.com/momoservertw/PlayerdataPlus/wiki/Location)**
 * **[Custom Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Custom-Commands)**
