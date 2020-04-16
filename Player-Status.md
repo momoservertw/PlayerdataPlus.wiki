@@ -13,7 +13,7 @@ Improves server security and make special states more customizable.
 - [Gamemode](#Gamemode)
 ***
 ## Fly
-Checks and disable illegal fly status.
+Checks and disables illegal fly status.
 ```
 Fly:
   Enable: false
@@ -63,7 +63,7 @@ Fly:
 * **Location** - The checking location. More information: [Location](https://github.com/momoservertw/PlayerdataPlus/wiki/Location)
 ***
 ## God
-Checks and disable illegal god status.  
+Checks and disables illegal god status.  
 Need: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)  
 ```
 God:
@@ -80,10 +80,14 @@ God:
     Login: true
     Leave: false
     World-Change: false
+  Location:
+    - world
+    - world_nether
+    - world_the_end
 ```
 ***
 ## Op
-Checks and disable illegal op status.
+Checks and disables illegal op status.
 ```
 Op:
   Enable: false
@@ -96,10 +100,14 @@ Op:
     Login: true
     Leave: false
     World-Change: false
+  Location:
+    - world
+    - world_nether
+    - world_the_end
 ```
 ***
 ## Op
-Checks and disable illegal gamemode status.
+Checks and disables illegal gamemode status.
 ```
 Gamemode:
   Enable: false
@@ -107,14 +115,19 @@ Gamemode:
     Survival:
       Enable: false
       Permissions:
+        - cmi.command.gm.survival
     Creative:
       Enable: true
       Permissions:
         - cmi.command.gm.creative
-    Creative:
+    Adventure:
       Enable: true
       Permissions:
-        - cmi.command.gm.creative
+        - cmi.command.gm.adventure
+    Spectator:
+      Enable: true
+      Permissions:
+        - cmi.command.gm.spectator
   Auto-Disable:
     Schedule:
       Enable: true
@@ -122,5 +135,15 @@ Gamemode:
     Login: true
     Leave: false
     World-Change: false
+  Location:
+    Survival: []
+    Creative: []
+    Adventure: []
+    Spectator: []
 ```
+* **Ignore**
+  * **Survival**
+    * **Enable** - Checks and disables illegal survival mode.
+* **Location**
+  * **Survival** - The location of checking survival mode. "[]" means all worlds. More information: [Location](https://github.com/momoservertw/PlayerdataPlus/wiki/Location)
 ***
