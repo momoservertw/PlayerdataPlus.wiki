@@ -10,5 +10,6 @@
 ## **Feature**
 * **[Clean](https://github.com/momoservertw/PlayerdataPlus/wiki/Clean)**
 * **[Nick](https://github.com/momoservertw/PlayerdataPlus/wiki/Nick)**
+* **[Player Status](https://github.com/momoservertw/PlayerdataPlus/wiki/Player-Status)**
 ## **Other**
 * **[Custom Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Custom-Commands)**
