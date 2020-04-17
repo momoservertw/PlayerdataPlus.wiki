@@ -13,7 +13,7 @@ Improves server security and make special states more customizable.
 - [Gamemode](#Gamemode)
 ***
 ## Fly
-Checks and disables illegal fly status.
+Disable player illegal fly status.
 ```
 Fly:
   Enable: false
@@ -41,17 +41,17 @@ Fly:
     - world_nether
     - world_the_end
 ```
-* **Enable** - Enable checking fly status and cancel it if player doesn't have permission or other ignore conditions.
+* **Enable** - Enable checking flight mode and cancel it if player doesn't have permission or other ignore conditions.
 * **No-Safe-Location**
-  * **Enable** - Bypass cancel if there don't have safe location on the button of player.
+  * **Enable** - Bypass cancel if there doesn't have safe location nearby players.
   * **Teleport**
-    * **Enable** - Teleport players to save location and cancel their fly status.
-    * **Range** - The searching range of blocks.
+    * **Enable** - Try to teleport players to safe location and cancel their fly status.
+    * **Range** - The searching range of location.
     * **Down-To-Top** - Checks the down side first.
 * **Ignore**
   * **Permissions** - Bypass cancel if players have certain permissions.
   * **[CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)**
-    * **tfly** - Bypass cancel if players have CMI tfly time.
+    * **tfly** - Bypass cancel if players have remain CMI tfly time.
   * **[Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/)** - Bypass cancel if player stays in a residence with "fly" flags.
 * **Check**
   * **Schedule**
@@ -63,7 +63,7 @@ Fly:
 * **Location** - The checking location. More information: [Location](https://github.com/momoservertw/PlayerdataPlus/wiki/Location)
 ***
 ## God
-Checks and disables illegal god status.  
+Disable player illegal god status.  
 Need: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)  
 ```
 God:
@@ -73,7 +73,7 @@ God:
       - cmi.command.god
     CMI:
       tgod: true
-  Auto-Disable:
+  Check:
     Schedule:
       Enable: true
       Interval: 100
@@ -87,13 +87,13 @@ God:
 ```
 ***
 ## Op
-Checks and disables illegal op status.
+Disable player illegal op status.
 ```
 Op:
   Enable: false
   Ignore:
     Permissions: []
-  Auto-Disable:
+  Check:
     Schedule:
       Enable: true
       Interval: 100
@@ -107,7 +107,7 @@ Op:
 ```
 ***
 ## Gamemode
-Checks and disables illegal gamemode.
+Disable player illegal gamemode.
 ```
 Gamemode:
   Enable: false
@@ -131,7 +131,7 @@ Gamemode:
       Default: "Survival"
       Permissions:
         - cmi.command.gm.spectator
-  Auto-Disable:
+  Check:
     Schedule:
       Enable: true
       Interval: 100
@@ -146,7 +146,7 @@ Gamemode:
 ```
 * **Ignore**
   * **Survival**
-    * **Enable** - Checks and disables illegal survival mode.
+    * **Enable** - Check survival mode.
     * **Default** - The changing default gamemode if players failed checking.
 * **Location**
   * **Survival** - The location of checking survival mode. "[]" means to check all worlds. More information: [Location](https://github.com/momoservertw/PlayerdataPlus/wiki/Location)
