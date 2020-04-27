@@ -1,17 +1,17 @@
-> Commands can be executed by following types.  
-> Support [Placeholders](https://github.com/momoservertw/EntityPlus/wiki/Placeholders).
+Commands can be executed by following types.  
+Support [Placeholders](https://github.com/momoservertw/EntityPlus/wiki/Placeholders).
 * **log** - sends the message to console.  
 * **broadcast** - sends the message to all players.  
 * **console** - executes the command by server.  
 * **bungee** - executes BungeeCord command. (need BungeeCord)  
-
-> When the command has a target.
+***
+When the command has a target.
 * **op** - executes the player command as operator. It will bypass that command permission.  
 * **player** - executes the player command.  
 * **chat** - sends chat message from player.  
 * **message** - sends message to player.  
 * **switch** sends player to another server. (need BungeeCord)  
-
+***
 ### Example
 ```
 Commands:
