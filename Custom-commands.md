@@ -12,6 +12,13 @@ When the command has a target.
 * **message** - sends message to player.  
 * **switch** sends player to another server. (need BungeeCord)  
 ***
+When the command has multiple targets.
+* **all-op** - executes the player command as operator for every target. It will bypass that command permission.  
+* **all-player** - executes the player command for every target.  
+* **all-chat** - sends chat message from player for every target.  
+* **all-message** - sends message to player for every target.  
+* **all-switch** sends player to another server for every target. (need BungeeCord)  
+***
 ### Example
 ```
 Commands:
