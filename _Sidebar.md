@@ -14,3 +14,4 @@
 ## **Other**
 * **[Location](https://github.com/momoservertw/PlayerdataPlus/wiki/Location)**
 * **[Custom Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Custom-Commands)**
+* **[PlaceHolders](https://github.com/momoservertw/PlayerdataPlus/wiki/PlaceHolders)**
