@@ -1,4 +1,4 @@
-Convert player data to another one for Offline Server.  
+Convert player data to another one.  
 ***
 **Index:** 
 ***
