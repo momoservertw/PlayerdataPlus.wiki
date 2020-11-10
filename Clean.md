@@ -50,7 +50,7 @@ Settings:
     To-Zip: true
 ```
 * **Offline-Player**
-  * **Priority-Order** - The sequence of checking offline player permission.
+  * **Priority-Order** - The sequence of getting offline player data.
 * **Config-Version** - The version of this configuration. It will automatically generate a new one if this config is out date.
 * **Debugging** - If you want to see if the player data is out of date or bypassed, you can turn on the Debug mode.
 * **Check-Updates** - Check the plugin updates when server starting and an operator joined the game.
