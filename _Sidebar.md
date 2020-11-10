@@ -3,10 +3,11 @@
 ## **Setup**
 * **[Installation](https://github.com/momoservertw/PlayerdataPlus/wiki/Installation)**
 * **[Dependence​](https://github.com/momoservertw/PlayerdataPlus/wiki/Dependence)**
-* **[Configuration](https://github.com/momoservertw/PlayerdataPlus/wiki/Configuration)**
 * **[Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Commands)**
 * **[Common problems](https://github.com/momoservertw/PlayerdataPlus/wiki/Common-problems)**
 * **[Permissions](https://github.com/momoservertw/PlayerdataPlus/wiki/Permissions)**
+## **Configuration**
+* **[config.yml](https://github.com/momoservertw/EntityPlus/wiki/config.yml)**
 ## **Feature**
 * **[Clean](https://github.com/momoservertw/PlayerdataPlus/wiki/Clean)**
 * **[Nick](https://github.com/momoservertw/PlayerdataPlus/wiki/Nick)**
