@@ -7,22 +7,37 @@ Improves server security and make special states more customizable.
 > 3. Uses [ItemJoin](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) to create a [one-time](https://github.com/RockinChaos/ItemJoin/wiki/Creating-Items#defining-an-items-itemflags) item as a reward.  
 ***
 **Index:**  
+- [Settings](#Settings)
 - [Fly](#Fly)
 - [God](#God)
 - [Op](#Op)
 - [Gamemode](#Gamemode)
+***
+## Settings
+```
+Settings:
+  Check:
+    Schedule:
+      Enable: true
+      Interval: 100
+    Login: true
+    Leave: false
+    World-Change: false
+```
+* **Check**
+  * **Schedule**
+    * **Enable** - Check online players every a specific time.
+    * **Interval** - The check interval. (ticks)
+  * **Login** - Checks when the players join the server.
+  * **World-Change** - Checks when the players teleport to another world.
 ***
 ## Fly
 Disable player illegal fly status.
 ```
 Fly:
   Enable: false
-  No-Safe-Location:
+  Teleport:
     Enable: true
-    Teleport:
-      Enable: true
-      Range: 5
-      Down-To-Top: true
   Ignore:
     Permissions:
       - cmi.command.fly
@@ -42,24 +57,13 @@ Fly:
     - world_the_end
 ```
 * **Enable** - Enable checking flight mode and cancel it if player doesn't have permission or other ignore conditions.
-* **No-Safe-Location**
-  * **Enable** - Bypass cancel if there doesn't have safe location nearby players.
-  * **Teleport**
-    * **Enable** - Try to teleport players to safe location and cancel their fly status.
-    * **Range** - The searching range of location.
-    * **Down-To-Top** - Checks the down side first.
+* **Teleport** - Teleport players to save location and cancel the fly status.
 * **Ignore**
   * **Permissions** - Bypass cancel if players have certain permissions.
   * **[CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)**
     * **tfly** - Bypass cancel if players have remain CMI tfly time.
+    * **cfly** - Bypass cancel if players have remain CMI ㄏfly time.
   * **[Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/)** - Bypass cancel if player stays in a residence with "fly" flags.
-* **Check**
-  * **Schedule**
-    * **Enable** - Check online players every a specific time.
-    * **Interval** - The check interval. (ticks)
-  * **Login** - Checks when the players join the server.
-  * **Leave** - Checks when the players leave the server.
-  * **World-Change** - Checks when the players teleport to another world.
 * **Location** - The checking location. More information: [Location](https://github.com/momoservertw/PlayerdataPlus/wiki/Location)
 ***
 ## God
@@ -78,7 +82,6 @@ God:
       Enable: true
       Interval: 100
     Login: true
-    Leave: false
     World-Change: false
   Location:
     - world
@@ -98,7 +101,6 @@ Op:
       Enable: true
       Interval: 100
     Login: true
-    Leave: false
     World-Change: false
   Location:
     - world
@@ -136,7 +138,6 @@ Gamemode:
       Enable: true
       Interval: 100
     Login: true
-    Leave: false
     World-Change: false
   Location:
     Survival: []
