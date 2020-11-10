@@ -7,7 +7,7 @@
 * **[Common problems](https://github.com/momoservertw/PlayerdataPlus/wiki/Common-problems)**
 * **[Permissions](https://github.com/momoservertw/PlayerdataPlus/wiki/Permissions)**
 ## **Configuration**
-* **[config.yml](https://github.com/momoservertw/EntityPlus/wiki/config.yml)**
+* **[config.yml](https://github.com/momoservertw/PlayerdataPlus/wiki/config.yml)**
 ## **Feature**
 * **[Clean](https://github.com/momoservertw/PlayerdataPlus/wiki/Clean)**
 * **[Nick](https://github.com/momoservertw/PlayerdataPlus/wiki/Nick)**
