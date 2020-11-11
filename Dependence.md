@@ -23,17 +23,17 @@ Unlink the discord accounts.
 **8. [SkinsRestorer](https://www.spigotmc.org/resources/skinsrestorer.2124/)** - (softdepend)   
 *Purge the player skins cache. (coming soon)*  
 
-**9. [ChatControlPro](https://www.spigotmc.org/resources/.2124/)** - (softdepend)   
-*Purge the player chat violation points. (coming soon)*  
-
-**10. [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** - (softdepend)  
+**9. [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** - (softdepend)  
 *Purge the player permissions and groups. (coming soon)*
 
-**11. [MyPet](https://www.spigotmc.org/resources/mypet.12725/)** - (softdepend)  
+**10. [MyPet](https://www.spigotmc.org/resources/mypet.12725/)** - (softdepend)  
 *Purge the player's pet data. (coming soon)*  
 
-**12. [NameTagEdit](https://www.spigotmc.org/resources/nametagedit.3836/)** - (softdepend)  
+**11. [NameTagEdit](https://www.spigotmc.org/resources/nametagedit.3836/)** - (softdepend)  
 Formatting the player name tag.
+
+**12. [MyCommand](https://www.spigotmc.org/resources/mycommand.22272/)** - (softdepend)  
+Clean playerdata and variables. Convert the YAML to MySQL. 
 
 
 ＊Support [Spigot](https://www.spigotmc.org/) and [Paper](https://papermc.io/).  
