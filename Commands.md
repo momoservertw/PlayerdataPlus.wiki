@@ -8,8 +8,8 @@
 - [/playerdataplus nick \<color\>](#playerdataplus-nick-color)
 - [/playerdataplus nick off](#playerdataplus-nick-off-player)
 ***
-＊<>: necessary, []: optional  
-### /playerdataplus
+＊<>: necessary, [ ]: optional  
+### /playerdataplus | /pdp
 Displays main command menu.
 ***
 ### /playerdataplus help
