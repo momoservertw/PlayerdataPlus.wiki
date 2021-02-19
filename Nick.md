@@ -1,5 +1,6 @@
-Format players' nicks and make chat messages more tidy.  
-More information: [Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Commands), [Permissions](https://github.com/momoservertw/PlayerdataPlus/wiki/Permissions)
+Format players' nicks and make the chat channel more tidy.
+> Commands: /pdp nick [nick] [color] [player]  
+> Commands: /pdp nick off  
 ***
 **Index:**  
 - [Limits](#Limits)
