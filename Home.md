@@ -25,17 +25,15 @@ Deleting data has certain risks, and the author is not responsible for any loss 
  - [AuthMe](https://www.spigotmc.org/resources/authmereloaded.6269/) - Clean up the old player accounts.
  - [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/) - Clean up the expired user with no bypass permission.
  - [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) - Clean up the expired linked-accounts.
-  
-2. Check the bypass permission for expired players.
 
-3. Auto cleanup the expired data when server is starting.
-
-4. Backup system and compress the files then create a detail log after clean the expired data.
-You can change the backup folder name and custom the backup path. Support: Logs, Playerdata, Advancements, Stats, Regions
-
-5. Nick formatting.
+**2. Nick formatting**
 Format players' nicks and make chat messages more tidy. Limits the nick length and the color. And automatically assign the color of a nickname by permission. Support CMI, NameTagEdit and custom commands!
-    
+
+**3. Player status control**
+Automatic disable players' status like OP, Fly, God mode.
+
+**4. User Convertor**
+Convert the offline player data to another one. Useful for offline servers.
   
 ***
 **GNU Lesser General Public License v3.0**
