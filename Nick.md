@@ -1,4 +1,4 @@
-Format players' nicks and make the chat channel more tidy.
+Format players' nicks and nametag.
 > Commands: /pdp nick [nick] [color] [player]  
 > Commands: /pdp nick off  
 ***
@@ -13,15 +13,15 @@ The rule of nicks.
 ```
 Limits:
   Length: 8
-  Pure-Color: true
+  Prevent-Color-Code: true
   Black-List:
     - fuck
     - bitch
 ```
-* **Length** - The input custom nick length. It does not include the regular formats in the configuration.  
+* **Length** - Custom string length limit for placeholder %nick%.
 `Bypass permission: playerdataplus.bypass.nick.length`
-* **Pure-Color** - Prevent players input any color code in their nicks.  
-`Bypass permission: playerdataplus.bypass.nick.purecolor`
+* **Prevent-Color-Code** - If the nickname contains a color code, the color code will be removed.
+`Bypass permission: playerdataplus.bypass.nick.colorcode`
 * **Black-List** - Prevent players input some bad words in their nicks.  
 `Bypass permission: playerdataplus.bypass.nick.blacklist`
 ***
@@ -31,38 +31,28 @@ Formatting the nicks and adding player id in their nicks.
 Formats:
   CMI:
     Enable: false
-    Tablist-Update: true
-    "On": "&%color%%nick%(%player%)"
-    "Off": "&%color%%player%"
-  NameTagEdit:
+    Update-Tablist: true
+    Nick:
+      Set: "&%color%%nick%(%player%)"
+    Name-Plate:
+      Prefix: "&%color%%nick% "
+      Suffix: ""
+      Color: "WHITE"
+  DiscordSRV:
     Enable: false
-    "On":
-      Prefix: "&%color%%nick% &f"
-      Suffix: ""
-    "Off":
-      Prefix: "&%color%"
-      Suffix: ""
+    Set: "%nick%(%player%)"
   Commands: []
-  #  - /nick &%nick_color%%nick%(%player%)
-  Commands-Off: []
-  #  - /nick &%nick_color%%player%
+  Commands-Clear: []
 ```
 * **[CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)**
   * **Enable** - Enable CMI nick formatting.
-  * **Tablist-Update** - Updates the player names in the tablist.
-  * **"On"** - The format of nick when players changed their nicks.
-  * **"Off"** - The format of nick when players canceled their nicks.
-* **[NameTagEdit](https://www.spigotmc.org/resources/nametagedit.3836/)**
-  * **Enable** - Enable NameTagEdit formatting.
-  * **"On"**
-    * **Prefix** - The format of name tag prefix when players changed their nicks.
-    * **Suffix** - The format of name tag suffix when players changed their nicks.
-  * **"Off"**
-    * **Prefix** - The format of name tag prefix when players canceled their nicks.
-    * **Suffix** - The format of name tag suffix when players canceled their nicks.
+  * **Update-Tablist** - Updates the Tablist after a player changed his name.
+  * **Nick**
+    * **Set** - The format of nick. Support placeholders.
+More information: [PlaceHolders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)
 * **Commands** - Executed custom commands when players changed their nicks.  
-More information: [custom commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Custom-Commands)
-* **Commands-Cancel** - Executed custom commands when players canceled their nicks.
+More information: [Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)
+* **Commands-Clear** - Executed custom commands when players canceled their nicks.
 ***
 ## Groups
 Define the player's default nick color.
