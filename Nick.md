@@ -3,13 +3,22 @@ Format players' nicks and nametag.
 > Commands: /pdp nick off  
 ***
 **Index:**  
+- [Settings](#Settings)
 - [Limits](#Limits)
 - [Formats](#Formats)
 - [Groups](#Groups)
-- [Colors Correspond](#Colors-Correspond)
+- [Color Alias](#Color-Alias)
+***
+## Settings
+
+```
+Command-Alias: true
+```
+
+* **Command-Alias** - Allows players to customize colors using other languages or aliases. Can be change in CorePlus plugins messages.yml.
 ***
 ## Limits
-By default, players cannot color their names or add color codes to their nicknames.
+By default, players cannot color their names or add color codes to their nicknames.  
 `Bypass permission: playerdataplus.bypass.nick.colorcode`
 
 ```
