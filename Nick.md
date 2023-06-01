@@ -9,19 +9,18 @@ Format players' nicks and nametag.
 - [Colors Correspond](#Colors-Correspond)
 ***
 ## Limits
-The rule of nicks.
+By default, players cannot color their names or add color codes to their nicknames.
+`Bypass permission: playerdataplus.bypass.nick.colorcode`
+
 ```
 Limits:
   Length: 8
-  Prevent-Color-Code: true
   Black-List:
     - fuck
     - bitch
 ```
 * **Length** - Custom string length limit for placeholder %nick%.
 `Bypass permission: playerdataplus.bypass.nick.length`
-* **Prevent-Color-Code** - If the nickname contains a color code, the color code will be removed.
-`Bypass permission: playerdataplus.bypass.nick.colorcode`
 * **Black-List** - Prevent players input some bad words in their nicks.  
 `Bypass permission: playerdataplus.bypass.nick.blacklist`
 ***
@@ -47,49 +46,26 @@ Formats:
 * **[CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)**
   * **Enable** - Enable CMI nick formatting.
   * **Update-Tablist** - Updates the Tablist after a player changed his name.
-  * **Nick**
-    * **Set** - The format of nick. Support placeholders.
-More information: [PlaceHolders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)
-* **Commands** - Executed custom commands when players changed their nicks.  
-More information: [Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)
+  * **Nick** - The format of nick. Support placeholders. More information: [PlaceHolders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)
+* **[DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/)** - Changing the Discord member nick if the player account is linked.
+* **Commands** - Executed custom commands when players changed their nicks. More information: [Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)
 * **Commands-Clear** - Executed custom commands when players canceled their nicks.
 ***
 ## Groups
-Define the player's default nick color.
-> Permission: playerdataplus.nick.color.GROUP
+Defining the player"s default nick color.
+> Permission: playerdataplus.nick.group.GROUP
 ```
 Groups:
-  Default: "a"
-  Custom:
-    0: "a"
-    1: "b"
-    2: "d"
-    3: "e"
+  default:
+    Priority: 0
+    Color: a
+  VIP:
+    Priority: 1
+    Color: b
+  MVP:
+    Priority: 2
+    Color: d
 ```
-* **Default** - The default nick color if player doesn't have any permission.
-* **Custom** - The default nick color for a player who has color permission. The highest number of group name will be chosen.  
-***
-## Colors Correspond
-The input words of colors when players are using commands to custom their nicks' color.
-For example, /playerdataplus nick MyNick green
-```
-Colors:
-  Correspond:
-    a: "green"
-    b: "aqua"
-    c: "red"
-    d: "light_purple"
-    e: "yellow"
-    f: "white"
-    0: "black"
-    1: "dark_blue"
-    2: "dark_green"
-    3: "dark_aqua"
-    4: "dark_red"
-    5: "dark_purple"
-    6: "gold"
-    7: "gray"
-    8: "dark_gray"
-    9: "blue"
-```
-***
+* **GROUP** - The name of the group, you can customize and add more.
+* **Priority** - The priority of the group. If a player has multiple permissions, the highest will be chosen.
+* **Color** - The default color of this group.
