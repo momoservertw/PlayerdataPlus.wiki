@@ -11,7 +11,7 @@
 ## **Feature**
 * **[Clean](https://github.com/momoservertw/PlayerdataPlus/wiki/Clean)**
 * **[Nick](https://github.com/momoservertw/PlayerdataPlus/wiki/Nick)**
-* **[Player Status](https://github.com/momoservertw/PlayerdataPlus/wiki/Player-Status)**
+* **[Player Status (In development)](https://github.com/momoservertw/PlayerdataPlus/wiki/Player-Status)**
 * **[User Convertor](https://github.com/momoservertw/PlayerdataPlus/wiki/User-Convertor)**
 ## **Other**
 * **[Location](https://github.com/momoservertw/PlayerdataPlus/wiki/Location)**
