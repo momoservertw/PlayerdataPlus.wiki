@@ -9,10 +9,10 @@
 ## **Configuration**
 * **[config.yml](https://github.com/momoservertw/PlayerdataPlus/wiki/config.yml)**
 ## **Feature**
-* **[Clean](https://github.com/momoservertw/PlayerdataPlus/wiki/Clean)**
 * **[Nick](https://github.com/momoservertw/PlayerdataPlus/wiki/Nick)**
+* **[Clean (In development)](https://github.com/momoservertw/PlayerdataPlus/wiki/Clean)**
 * **[Player Status (In development)](https://github.com/momoservertw/PlayerdataPlus/wiki/Player-Status)**
-* **[User Convertor](https://github.com/momoservertw/PlayerdataPlus/wiki/User-Convertor)**
+* **[User Convertor (In development)](https://github.com/momoservertw/PlayerdataPlus/wiki/User-Convertor)**
 ## **Other**
 * **[Location](https://github.com/momoservertw/PlayerdataPlus/wiki/Location)**
 * **[Custom Commands](https://github.com/momoservertw/PlayerdataPlus/wiki/Custom-Commands)**
