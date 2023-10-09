@@ -1,5 +1,5 @@
 Format players' nicks and nametag.
-> Commands: /pdp nick <nick> [color] [player]  
+> Commands: /pdp nick \<nick\> [color] [player]  
 > Commands: /pdp nick off  
 ***
 **Index:**  
