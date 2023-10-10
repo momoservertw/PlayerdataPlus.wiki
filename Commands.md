@@ -4,8 +4,7 @@
 - [/playerdataplus reload](#playerdataplus-reload)
 - [/playerdataplus version](#playerdataplus-version)
 - [/playerdataplus nick \<nickName\> [color] [player]](#playerdataplus-nick-nickname-color-player)
-- [/playerdataplus clean [type]](#playerdataplus-clean-type)
-- [/playerdataplus nick off](#playerdataplus-nick-off-player)
+- [/playerdataplus nick off <player>](#playerdataplus-nick-off-player)
 ***
 ＊<>: necessary, [ ]: optional  
 ### /playerdataplus | /pdp
@@ -22,11 +21,6 @@ Reloads the configuration.
 `Permission: playerdataplus.command.version`  
 Checks the plugin version and updates.
 ***
-### /playerdataplus clean [type]
-`Permission: playerdataplus.command.clean`  
-Cleans the expired data.
-* **type** - The type of data.
-***
 ### /playerdataplus nick \<nickName\> [color] [player]
 `Permission: playerdataplus.command.nick`  
 Changes and formats player's nick name.
@@ -39,4 +33,10 @@ Changes and formats player's nick name.
 ### /playerdataplus nick off [player]
 `Permission: playerdataplus.command.nick`  
 Cancels player's nick name and set it to default format.
+***
+## Dev-Features
+### /playerdataplus clean [type]
+`Permission: playerdataplus.command.clean`  
+Cleans the expired data.
+* **type** - The type of data.
 ***
