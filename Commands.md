@@ -21,7 +21,7 @@ Reloads the configuration.
 `Permission: playerdataplus.command.version`  
 Checks the plugin version and updates.
 ***
-### /playerdataplus nick \<nickName\> [color] [player]
+### /playerdataplus nick \<nickName\> [color]
 `Permission: playerdataplus.command.nick`  
 Changes and formats player's nick name.
 * **color** - Specifies the color of nick. Usable: 0\~9, a\~f, green, light_blue...  
@@ -30,9 +30,11 @@ Changes and formats player's nick name.
 * **player** - Changes other player's nick.  
 `Permission: playerdataplus.command.nick.other`  
 ***
-### /playerdataplus nick off [player]
+### /playerdataplus nick \<off\> [player]
 `Permission: playerdataplus.command.nick`  
 Cancels player's nick name and set it to default format.
+* **player** - Changes other player's nick.  
+`Permission: playerdataplus.command.nick.other`  
 ***
 ## Dev-Features
 ### /playerdataplus clean [type]
